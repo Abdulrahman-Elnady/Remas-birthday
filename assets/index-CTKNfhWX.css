@@ -36,3 +36,11 @@ html.in-sg button[aria-label^="Open your passport,"]{opacity:0;pointer-events:no
   .sg-wrap .sg-banner{min-height:3.1rem}
   .sg-wrap .sg-sliders>*+*{margin-top:0}
 }
+/* chapter nav: small round button at bottom-right on phones */
+@media (max-width:640px){
+  nav[aria-label="Chapters"]{left:auto!important;right:14px;bottom:calc(1rem + env(safe-area-inset-bottom))!important;transform:none!important;max-width:none!important;padding-bottom:0!important}
+  nav[aria-label="Chapters"]>button{width:44px;height:44px;min-height:44px;padding:0;justify-content:center;border-radius:9999px;gap:0}
+  nav[aria-label="Chapters"]>button>*:not(svg:last-child){display:none}
+  nav[aria-label="Chapters"]>button>svg:last-child{margin:0}
+  nav[aria-label="Chapters"]>ul{left:auto!important;right:0!important;transform:none!important;width:min(16rem,calc(100vw - 2rem))}
+}

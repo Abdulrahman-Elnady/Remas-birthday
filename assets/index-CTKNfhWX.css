@@ -44,3 +44,20 @@ html.in-sg button[aria-label^="Open your passport,"]{opacity:0;pointer-events:no
   nav[aria-label="Chapters"]>button>svg:last-child{margin:0}
   nav[aria-label="Chapters"]>ul{left:auto!important;right:0!important;transform:none!important;width:min(16rem,calc(100vw - 2rem))}
 }
+
+/* phones: stamp counter tucks away while scrolling down, like the nav button */
+@media (max-width:640px){html.sd-down button[aria-label^="Open your passport,"]{opacity:0;pointer-events:none;transform:translateY(12px)}}
+/* touch: comfortable tap targets for text buttons and tabs */
+@media (pointer:coarse){main button:not([aria-label]):not(.rounded-full),main [role="radio"],main [role="tab"]{min-height:40px}}
+@media (pointer:coarse){main button[aria-label^="Facet"]{min-height:40px}}
+
+/* masa: make it obvious the facets are tappable */
+.tap-call{max-width:28ch}
+@media (prefers-reduced-motion:no-preference){
+  .tap-call{animation:tapcall 2.4s ease-in-out infinite}
+  .gem-f:not(.lit){animation:facetcall 2.4s ease-in-out infinite;animation-delay:var(--d,0s)}
+}
+@keyframes tapcall{0%,to{opacity:.7}50%{opacity:1}}
+@keyframes facetcall{0%,to{fill:#b69ade24;filter:none}50%{fill:#d6c4ff6b;filter:drop-shadow(0 0 7px rgba(230,211,160,.55))}}
+/* phones: no per-frame box-shadow repaint on the watch frame; spin rays on the compositor */
+@media (max-width:640px){.jewel{animation:none;box-shadow:0 0 56px 10px #dccfd066,0 30px 50px -24px #000c}.rays{will-change:transform}}

@@ -141,3 +141,5 @@ html.in-sg button[aria-label^="Open your passport,"]{opacity:0;pointer-events:no
 #giftwar .ar{font-family:Amiri,"Geeza Pro","Noto Naskh Arabic",serif!important;line-height:1.5!important;font-style:normal!important}
 #giftwar .gw-snd{position:absolute;right:max(1rem,4vw);bottom:max(1.25rem,env(safe-area-inset-bottom));left:auto;top:auto;z-index:5;opacity:.8}
 #giftwar p.ar{font-size:clamp(2.4rem,10vw,3.8rem)!important;line-height:1.35!important}
+
+@keyframes rvTw{0%,100%{opacity:.25;transform:scale(.55) rotate(0deg)}50%{opacity:1;transform:scale(1.15) rotate(25deg)}}@keyframes rvBreath{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.07)}}.rv-tw{animation:rvTw 2.6s ease-in-out infinite}.rv-breath{animation:rvBreath 4.2s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.rv-tw,.rv-breath{animation:none}}

@@ -127,3 +127,8 @@ html.in-sg button[aria-label^="Open your passport,"]{opacity:0;pointer-events:no
 .mag-wrap.mag-wrap43{width:min(90vw,440px)}
 .mag-vid.mag-vid43{aspect-ratio:4/3}
 .mag-sec .ar{font-style:normal!important}
+
+/* v64: gift-war credits-style section */
+#giftwar .ar{font-family:Amiri,"Geeza Pro","Noto Naskh Arabic",serif!important;line-height:1.5!important;font-style:normal!important}
+#giftwar .gw-snd{position:absolute;right:max(1rem,4vw);bottom:max(1.25rem,env(safe-area-inset-bottom));left:auto;top:auto;z-index:5;opacity:.8}
+#giftwar p.ar{font-size:clamp(2.4rem,10vw,3.8rem)!important;line-height:1.35!important}

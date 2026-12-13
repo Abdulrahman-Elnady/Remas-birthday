@@ -3,5 +3,9 @@
 // WISH_ENDPOINT: a Google Apps Script web-app URL that saves her wish into a Google Sheet. Leave "" to turn it off.
 window.REMA_CONFIG = {
   GA_ID: "G-61S0847BBY",
-  WISH_ENDPOINT: ""
+  WISH_ENDPOINT: "",
+  // Her birth date as YYYY-MM-DD (12/7/2010 read as day/month = 12 July). For 7 December use "2010-12-07".
+  BIRTH_DATE: "2010-07-12",
+  // Local Egypt hour (24h) the night sky is drawn for.
+  BIRTH_HOUR: 21
 };

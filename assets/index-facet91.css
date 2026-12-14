@@ -241,3 +241,14 @@ html.in-sg button[aria-label^="Open your passport,"]{opacity:0;pointer-events:no
 .dev-glint{position:absolute;top:-5%;bottom:-5%;left:-55%;width:45%;opacity:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(90deg,transparent,rgba(255,244,205,.6),transparent)}
 @media (hover:none){.bs-dust:nth-child(n+21){display:none}}
 @media (prefers-reduced-motion:reduce){.bs-beam,.bs-frameglow,.bs-dust{display:none}}
+
+/* v93 painterly art-direction layer: oil-canvas weave, varnish glaze, vignette */
+body::after{content:"";position:fixed;inset:0;z-index:9990;pointer-events:none;mix-blend-mode:multiply;opacity:.5;
+background:
+radial-gradient(ellipse 120% 95% at 50% 45%,transparent 58%,rgba(46,28,40,.34) 100%),
+linear-gradient(180deg,rgba(255,224,170,.08),rgba(120,70,60,.07)),
+url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='c'><feTurbulence type='fractalNoise' baseFrequency='.9 .06' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .2  0 0 0 .55 0'/></filter><filter id='d'><feTurbulence type='fractalNoise' baseFrequency='.06 .9' numOctaves='3' seed='9'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .22  0 0 0 0 .2  0 0 0 .45 0'/></filter><rect width='260' height='260' filter='url(%23c)'/><rect width='260' height='260' filter='url(%23d)'/></svg>")}
+.paper{background-image:radial-gradient(ellipse at 88% 6%,rgba(185,163,207,.3),transparent 55%),radial-gradient(ellipse at 8% 96%,rgba(232,183,170,.28),transparent 55%),radial-gradient(ellipse at 50% 50%,rgba(255,240,205,.35),transparent 70%),var(--grain)}
+.font-serif.italic,h1,h2{text-shadow:0 1px 0 rgba(255,244,214,.35)}
+img:not(.dev-img):not(.dev-ghost){filter:saturate(1.05) contrast(1.03)}
+@media (prefers-reduced-motion:reduce){body::after{opacity:.35}}

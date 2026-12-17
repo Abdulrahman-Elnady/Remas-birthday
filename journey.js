@@ -75,10 +75,10 @@
   var KEYS = [
     { p: 0.00, c: { s0: "#0F57C2", s1: "#2A7BD9", s2: "#4F9EEA", s3: "#86BEF0", s4: "#BDDCF6", glow: "#FFF2C4", far: "#7FA6C8", mid: "#3F7F6A", near: "#1F4F3D", riverT: "#A7D2F0", riverB: "#3F86C6", cT: "#FFFFFF", cB: "#CFE2F5", mist: "#E1F0FB", rim: "#FFFFFF", sail: "#FFFFFF" }, v: { ca: .95, ga: .30, rl: 0, rr: .10, vg: .16, mt: .30 } },
     { p: 0.17, c: { s0: "#165DC4", s1: "#3485D8", s2: "#68A9E6", s3: "#A2CBEB", s4: "#DCEBF2", glow: "#FFF0C0", far: "#7AA0C0", mid: "#3F7B62", near: "#214D3B", riverT: "#B4D6EC", riverB: "#4688C4", cT: "#FFFFFF", cB: "#D6E3F0", mist: "#E4F0F6", rim: "#FFFFFF", sail: "#FFFFFF" }, v: { ca: .95, ga: .34, rl: 0, rr: .12, vg: .17, mt: .32 } },
-    { p: 0.30, c: { s0: "#3C66B4", s1: "#6E8CC4", s2: "#BBB4C4", s3: "#EBCFB0", s4: "#FFE6BE", glow: "#F5D49A", far: "#A0A3B4", mid: "#5F7A5E", near: "#34452F", riverT: "#F2E0BC", riverB: "#7A98BE", cT: "#FFF6E6", cB: "#EBD2B8", mist: "#FBE8CC", rim: "#F6E0B0", sail: "#FFF0CC" }, v: { ca: .95, ga: .55, rl: 0, rr: .30, vg: .20, mt: .40 } },
-    { p: 0.40, c: { s0: "#44609F", s1: "#7F83B5", s2: "#CDA9B4", s3: "#F0B89A", s4: "#F8D3A0", glow: "#EEBB84", far: "#A28CA0", mid: "#61594A", near: "#3A2F2A", riverT: "#F0C694", riverB: "#857FA8", cT: "#F6E2D2", cB: "#E8B2A0", mist: "#F3CFAE", rim: "#F2CE9C", sail: "#FFD9A0" }, v: { ca: .93, ga: .80, rl: .02, rr: .60, vg: .24, mt: .50 } },
-    { p: 0.48, c: { s0: "#3A4A8C", s1: "#6B63A0", s2: "#B9789C", s3: "#E39A8A", s4: "#F2BE8C", glow: "#E8A07A", far: "#84627A", mid: "#4C3B48", near: "#2B2029", riverT: "#E3A38A", riverB: "#6A5F90", cT: "#E6BCC0", cB: "#E79A8C", mist: "#E8AE96", rim: "#EDB08C", sail: "#FFB070" }, v: { ca: .90, ga: 1, rl: .04, rr: .90, vg: .28, mt: .55 } },
-    { p: 0.56, c: { s0: "#2A2F6A", s1: "#4E3E86", s2: "#8C5290", s3: "#C9708C", s4: "#E79C84", glow: "#D9787E", far: "#5C3E66", mid: "#3A2844", near: "#211628", riverT: "#CF7F94", riverB: "#473C78", cT: "#7A4C8C", cB: "#D77C92", mist: "#D88C96", rim: "#E8A0AE", sail: "#FF8F5C" }, v: { ca: .88, ga: 1, rl: .08, rr: 1, vg: .33, mt: .55 } },
+    { p: 0.30, c: { s0: "#3C66B4", s1: "#6E8CC4", s2: "#BBB4C4", s3: "#EBCFB0", s4: "#FFE6BE", glow: "#F5D49A", far: "#A0A3B4", mid: "#5F7A5E", near: "#34452F", riverT: "#F2E0BC", riverB: "#7A98BE", cT: "#FFF6E6", cB: "#EBD2B8", mist: "#FBE8CC", rim: "#F6E0B0", sail: "#FFF6E8" }, v: { ca: .95, ga: .55, rl: 0, rr: .30, vg: .20, mt: .40 } },
+    { p: 0.40, c: { s0: "#44609F", s1: "#7F83B5", s2: "#CDA9B4", s3: "#F0B89A", s4: "#F8D3A0", glow: "#EEBB84", far: "#A28CA0", mid: "#61594A", near: "#3A2F2A", riverT: "#F0C694", riverB: "#857FA8", cT: "#F6E2D2", cB: "#E8B2A0", mist: "#F3CFAE", rim: "#F2CE9C", sail: "#FFEBD8" }, v: { ca: .93, ga: .80, rl: .02, rr: .60, vg: .24, mt: .50 } },
+    { p: 0.48, c: { s0: "#3A4A8C", s1: "#6B63A0", s2: "#B9789C", s3: "#E39A8A", s4: "#F2BE8C", glow: "#E8A07A", far: "#84627A", mid: "#4C3B48", near: "#2B2029", riverT: "#E3A38A", riverB: "#6A5F90", cT: "#E6BCC0", cB: "#E79A8C", mist: "#E8AE96", rim: "#EDB08C", sail: "#F8D6C8" }, v: { ca: .90, ga: 1, rl: .04, rr: .90, vg: .28, mt: .55 } },
+    { p: 0.56, c: { s0: "#2A2F6A", s1: "#4E3E86", s2: "#8C5290", s3: "#C9708C", s4: "#E79C84", glow: "#D9787E", far: "#5C3E66", mid: "#3A2844", near: "#211628", riverT: "#CF7F94", riverB: "#473C78", cT: "#7A4C8C", cB: "#D77C92", mist: "#D88C96", rim: "#E8A0AE", sail: "#E8BAC2" }, v: { ca: .88, ga: 1, rl: .08, rr: 1, vg: .33, mt: .55 } },
     { p: 0.64, c: { s0: "#171C56", s1: "#2F2A7A", s2: "#5E3F8E", s3: "#9B5586", s4: "#CC7A8A", glow: "#BC5E7E", far: "#38295C", mid: "#251C46", near: "#140E2A", riverT: "#A8668A", riverB: "#2A2A64", cT: "#34265F", cB: "#9E5784", mist: "#B66A88", rim: "#D69ABB", sail: "#6E4470" }, v: { ca: .78, ga: .85, rl: .12, rr: .80, vg: .40, mt: .50 } },
     { p: 0.73, c: { s0: "#0A1040", s1: "#161C60", s2: "#2C2878", s3: "#5A3B84", s4: "#9C5580", glow: "#9E4A72", far: "#20255A", mid: "#151A44", near: "#0B0F2F", riverT: "#774977", riverB: "#1B2158", cT: "#1C2260", cB: "#69407F", mist: "#7B4C80", rim: "#A18AC8", sail: "#2A2C66" }, v: { ca: .62, ga: .50, rl: .30, rr: .45, vg: .46, mt: .42 } },
     { p: 0.83, c: { s0: "#050B2B", s1: "#0A1546", s2: "#10215C", s3: "#193070", s4: "#274080", glow: "#2A4C9C", far: "#162456", mid: "#0D1840", near: "#070C26", riverT: "#1F3470", riverB: "#0A1236", cT: "#14205A", cB: "#2A3E88", mist: "#1C3778", rim: "#9DB8FF", sail: "#141C4C" }, v: { ca: .50, ga: .20, rl: .55, rr: .20, vg: .50, mt: .32 } },
@@ -359,13 +359,63 @@
     s += '<circle class="jr-f-' + cls + '" cx="' + tx.toFixed(1) + '" cy="' + ty.toFixed(1) + '" r="' + (h * 0.03).toFixed(1) + '"/>';
     return s;
   }
+
+  /* elegant replacements: olive branches (like the site's line art), cypress trees, a pair of swans */
+  function branchGroup(x, y, h, lean, seed, thick, cls) {
+    cls = cls || "near";
+    var r = rng(seed), s = "", i;
+    var tx = x + lean * h, ty = y - h, cx = x + lean * h * 0.05 + (lean >= 0 ? -1 : 1) * h * 0.12, cy = y - h * 0.5;
+    var L = [], R = [], N = 16, th = Math.max(2.2, thick * 0.34);
+    function at(t) {
+      var u = 1 - t;
+      return { x: u * u * x + 2 * u * t * cx + t * t * tx, y: u * u * y + 2 * u * t * cy + t * t * ty,
+               dx: 2 * u * (cx - x) + 2 * t * (tx - cx), dy: 2 * u * (cy - y) + 2 * t * (ty - cy) };
+    }
+    for (i = 0; i <= N; i++) {
+      var t = i / N, q = at(t), dl = Math.hypot(q.dx, q.dy) || 1, wd = th * (1 - 0.8 * t) * 0.5;
+      L.push((q.x - q.dy / dl * wd).toFixed(1) + "," + (q.y + q.dx / dl * wd).toFixed(1));
+      R.push((q.x + q.dy / dl * wd).toFixed(1) + "," + (q.y - q.dx / dl * wd).toFixed(1));
+    }
+    s += '<polygon class="jr-f-' + cls + '" points="' + L.join(" ") + " " + R.reverse().join(" ") + '"/>';
+    var leaves = "", nL = Math.round(h / 11), side = 1;
+    function leaf(px, py, ang, len) {
+      var ex = px + Math.cos(ang) * len, ey = py + Math.sin(ang) * len, mx = (px + ex) / 2, my = (py + ey) / 2;
+      var nx = -Math.sin(ang) * len * 0.2, ny = Math.cos(ang) * len * 0.2;
+      return "M" + px.toFixed(1) + "," + py.toFixed(1) + " Q" + (mx + nx).toFixed(1) + "," + (my + ny).toFixed(1) + " " + ex.toFixed(1) + "," + ey.toFixed(1) +
+             " Q" + (mx - nx).toFixed(1) + "," + (my - ny).toFixed(1) + " " + px.toFixed(1) + "," + py.toFixed(1) + "Z ";
+    }
+    for (i = 0; i < nL; i++) {
+      var tt = 0.2 + 0.8 * (i / nL), p = at(tt), base = Math.atan2(p.dy, p.dx);
+      var ll = h * (0.085 - 0.045 * tt) * (0.85 + r() * 0.3);
+      leaves += leaf(p.x, p.y, base + side * (0.75 + r() * 0.25) + 0.15, ll);
+      if (i % 3 === 0) leaves += leaf(p.x, p.y, base - side * (0.8 + r() * 0.3), ll * 0.85);
+      side = -side;
+    }
+    var pt = at(1);
+    leaves += leaf(pt.x, pt.y, Math.atan2(pt.dy, pt.dx), h * 0.06);
+    s += '<path class="jr-f-' + cls + '" d="' + leaves + '"/>';
+    return s;
+  }
+  function cypress(x, base, h, w, cls) {
+    return '<path class="jr-f-' + cls + '" d="M' + (x - w).toFixed(1) + ',' + base + ' C' + (x - w * 1.25).toFixed(1) + ',' + (base - h * 0.55).toFixed(1) + ' ' + (x - w * 0.5).toFixed(1) + ',' + (base - h * 0.9).toFixed(1) + ' ' + x.toFixed(1) + ',' + (base - h).toFixed(1) +
+      ' C' + (x + w * 0.5).toFixed(1) + ',' + (base - h * 0.9).toFixed(1) + ' ' + (x + w * 1.25).toFixed(1) + ',' + (base - h * 0.55).toFixed(1) + ' ' + (x + w).toFixed(1) + ',' + base + ' Z"/>';
+  }
+  function swanPath() {
+    return "M18 80 C32 106 60 130 110 130 C150 130 176 124 188 108 C198 98 200 84 195 70 C190 56 187 44 192 34 C196 28 202 27 206 28 L225 34 L207 22 C200 12 190 14 188 25 C184 36 176 44 176 60 C176 76 180 86 164 90 C140 80 118 72 94 80 C70 88 44 92 18 80 Z";
+  }
+  function swansSVG() {
+    return '<svg class="jr-svg" viewBox="0 0 240 150" width="100%" height="100%" style="overflow:visible">' +
+      '<g transform="translate(-44,36) scale(.56)"><path class="jr-f-sail" d="' + swanPath() + '" opacity=".9"/></g>' +
+      '<g transform="translate(18,10)"><path class="jr-f-sail" d="' + swanPath() + '"/></g>' +
+      '<path class="jr-f-sail" d="M30 142 Q110 148 224 142 Q120 145 30 142Z" opacity=".3"/></svg>';
+  }
   function midSVG() {          /* far bank: a low tree line with tiny palms */
     var n = noise1(31), r = rng(9), w = 1600, h = 90, i;
     var p = ridgePaths(w, h, function (x) { return clamp(0.74 - 0.2 * n(x * 9) - 0.1 * n(x * 31) * (0.4 + x), 0.2, 0.95); }, 8);
     var palms = "";
-    for (i = 0; i < 9; i++) {
-      var px = 120 + r() * 1360, base = h * 0.78;
-      palms += palmGroup(px, base, 26 + r() * 22, (r() - 0.5) * 0.18, 100 + i, 2.6, "mid");
+    for (i = 0; i < 12; i++) {
+      var px = 90 + r() * 1420, base = h * 0.8;
+      palms += cypress(px, base, 34 + r() * 34, 3.4 + r() * 2.4, "mid");
     }
     return '<svg class="jr-svg" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" width="100%" height="100%">' + RIM +
       fillPath("jr-f-mid", p.fill) + '<path d="' + p.top + '" fill="none" stroke="url(#jrRim)" stroke-width="1" vector-effect="non-scaling-stroke"/>' + palms + '</svg>';
@@ -378,11 +428,11 @@
     var pl = side ? [[0.8, 0.1, -0.2, 240, 10], [0.92, 0.0, 0.16, 290, 12]] : [[0.2, 0.0, 0.18, 300, 12], [0.07, 0.0, -0.2, 235, 10], [0.4, 0.3, 0.1, 170, 8]];
     pl.forEach(function (q, idx) {
       var px = q[0] * w, py = top(q[0]) * h + 6;
-      s += palmGroup(px, py, q[3], q[2], 300 + idx + (side ? 9 : 0), q[4]);
+      s += branchGroup(px, py, q[3] * 1.05, q[2] * 1.5, 300 + idx + (side ? 9 : 0), q[4]);
     });
     var reeds = "";
-    for (i = 0; i < 46; i++) {
-      var rx = r() * w, ry = top(rx / w) * h + 4, rh = 40 + r() * 90, bend = (r() - 0.5) * 38;
+    for (i = 0; i < 30; i++) {
+      var rx = r() * w, ry = top(rx / w) * h + 4, rh = 30 + r() * 70, bend = (r() - 0.5) * 38;
       reeds += "M" + rx.toFixed(1) + "," + ry.toFixed(1) + " Q" + (rx + bend * 0.3).toFixed(1) + "," + (ry - rh * 0.6).toFixed(1) + " " + (rx + bend).toFixed(1) + "," + (ry - rh).toFixed(1) + " ";
     }
     return '<svg class="jr-svg" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMax meet" width="100%" height="100%">' + RIM +
@@ -391,8 +441,8 @@
   }
   function grassSVG() {
     var r = rng(61), d = "", i, w = 1600, h = 70;
-    for (i = 0; i < 260; i++) {
-      var x = r() * w, bh = 14 + r() * 40, bend = (r() - 0.5) * 18;
+    for (i = 0; i < 190; i++) {
+      var x = r() * w, bh = 10 + r() * 28, bend = (r() - 0.5) * 18;
       d += "M" + (x - 2).toFixed(1) + "," + h + " Q" + (x + bend * 0.4).toFixed(1) + "," + (h - bh * 0.6).toFixed(1) + " " + (x + bend).toFixed(1) + "," + (h - bh).toFixed(1) + " L" + (x + 2).toFixed(1) + "," + h + " Z ";
     }
     return '<svg class="jr-svg" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none" width="100%" height="100%"><path class="jr-f-near" d="' + d + 'M0,' + h + ' L' + w + ',' + h + ' L' + w + ',' + (h - 6) + ' L0,' + (h - 6) + ' Z"/></svg>';
@@ -521,7 +571,7 @@
 
     /* static artwork, generated once */
     drawMoon(E.moon.querySelector(".m-disc"));
-    E.far.innerHTML = farSVG(); E.mid.innerHTML = midSVG(); E.boat.innerHTML = boatSVG();
+    E.far.innerHTML = farSVG(); E.mid.innerHTML = midSVG(); E.boat.innerHTML = swansSVG();
     E.nearL.innerHTML = bankSVG(0); E.nearR.innerHTML = bankSVG(1); E.nearR.firstChild.style.transform = "scaleX(-1)"; E.grass.innerHTML = grassSVG();
     E.rays.style.backgroundImage = raysGradient(3);
 
@@ -624,7 +674,7 @@
       box(E.river, 0, S.hy, w, h - S.hy);
       box(E.mist, 0, S.hy - h * 0.05, w, h * 0.12);
       var mh = h * 0.06; box(E.mid, 0, S.hy - mh + 1, w, mh + 1);
-      var bw = clamp(w * 0.13, 84, 200); box(E.boat, 0, 0, bw, bw * 0.71); S.bw = bw;
+      var bw = clamp(w * 0.21, 110, 270); box(E.boat, 0, 0, bw, bw * 0.71); S.bw = bw;
       var lh = clamp(Math.min(h * 0.46, w * 0.7), 150, 460); box(E.nearL, -w * 0.03, h - lh, lh * 1.41, lh);
       var rh = clamp(Math.min(h * 0.38, w * 0.55), 120, 380); box(E.nearR, w - rh * 1.41 + w * 0.025, h - rh, rh * 1.41, rh);
       var gh2 = h * 0.06; box(E.grass, 0, h - gh2, w, gh2);
@@ -757,7 +807,7 @@
         c.el.style.transform = "translate3d(" + x.toFixed(1) + "px," + (c.ty).toFixed(1) + "px,0)";
       });
       var bob = Math.sin(t * 1.1) * 1.6, bx = S.boatX - S.bw / 2, by = S.hy + (S.H - S.hy) * 0.3 - S.bw * 0.71;
-      E.boat.style.transform = "translate3d(" + bx.toFixed(1) + "px," + (by + bob).toFixed(1) + "px,0) rotate(" + (Math.sin(t * 0.9) * 0.7).toFixed(2) + "deg)";
+      E.boat.style.transform = "translate3d(" + bx.toFixed(1) + "px," + (by + bob).toFixed(1) + "px,0) rotate(" + (Math.sin(t * 0.9) * 0.25).toFixed(2) + "deg)";
     }
     function drawStars(t, dt) {
       var c = sctx, W = S.W, H = S.H, hy = S.hy, dark = S.dark, fw = S.fw;

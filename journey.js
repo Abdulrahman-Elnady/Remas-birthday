@@ -76,10 +76,10 @@
     { p: 0.00, c: { s0: "#5B4A92", s1: "#8672B8", s2: "#B9A2D4", s3: "#E3C7DC", s4: "#F8E4E4", glow: "#FFE8CC", far: "#9C8CBC", mid: "#6A5E8C", near: "#3D3360", riverT: "#EBD6E4", riverB: "#8A7AB6", cT: "#FFF6F2", cB: "#E6CFE2", mist: "#F8E8EE", rim: "#FBE2CC", sail: "#FFFFFF" }, v: { ca: .95, ga: .30, rl: 0, rr: .10, vg: .16, mt: .30 } },
     { p: 0.17, c: { s0: "#5F4E98", s1: "#8D78BC", s2: "#BFA6D6", s3: "#E8C8D8", s4: "#FAE6E0", glow: "#FFE6C4", far: "#9F8EBC", mid: "#6C5E88", near: "#3F3460", riverT: "#EDD6E2", riverB: "#8E7EB8", cT: "#FFF6F0", cB: "#EAD0DE", mist: "#F9E6E8", rim: "#FBE0C4", sail: "#FFFAF2" }, v: { ca: .95, ga: .34, rl: 0, rr: .12, vg: .17, mt: .32 } },
     { p: 0.30, c: { s0: "#5A4C92", s1: "#8E7ABA", s2: "#C9A8CE", s3: "#EDC4C6", s4: "#FBE2C6", glow: "#F6D2A4", far: "#A692B4", mid: "#6E5E7E", near: "#3F3250", riverT: "#F2D8C8", riverB: "#8F80B4", cT: "#FFF2EA", cB: "#EFCFD2", mist: "#FAE4D4", rim: "#F6DCB4", sail: "#FFF6E8" }, v: { ca: .95, ga: .55, rl: 0, rr: .30, vg: .20, mt: .40 } },
-    { p: 0.40, c: { s0: "#44609F", s1: "#7F83B5", s2: "#CDA9B4", s3: "#F0B89A", s4: "#F8D3A0", glow: "#EEBB84", far: "#A28CA0", mid: "#61594A", near: "#3A2F2A", riverT: "#F0C694", riverB: "#857FA8", cT: "#F6E2D2", cB: "#E8B2A0", mist: "#F3CFAE", rim: "#F2CE9C", sail: "#FFEBD8" }, v: { ca: .93, ga: .80, rl: .02, rr: .60, vg: .24, mt: .50 } },
-    { p: 0.48, c: { s0: "#3A4A8C", s1: "#6B63A0", s2: "#B9789C", s3: "#E39A8A", s4: "#F2BE8C", glow: "#E8A07A", far: "#84627A", mid: "#4C3B48", near: "#2B2029", riverT: "#E3A38A", riverB: "#6A5F90", cT: "#E6BCC0", cB: "#E79A8C", mist: "#E8AE96", rim: "#EDB08C", sail: "#F8D6C8" }, v: { ca: .90, ga: 1, rl: .04, rr: .90, vg: .28, mt: .55 } },
-    { p: 0.56, c: { s0: "#2A2F6A", s1: "#4E3E86", s2: "#8C5290", s3: "#C9708C", s4: "#E79C84", glow: "#D9787E", far: "#5C3E66", mid: "#3A2844", near: "#211628", riverT: "#CF7F94", riverB: "#473C78", cT: "#7A4C8C", cB: "#D77C92", mist: "#D88C96", rim: "#E8A0AE", sail: "#E8BAC2" }, v: { ca: .88, ga: 1, rl: .08, rr: 1, vg: .33, mt: .55 } },
-    { p: 0.64, c: { s0: "#171C56", s1: "#2F2A7A", s2: "#5E3F8E", s3: "#9B5586", s4: "#CC7A8A", glow: "#BC5E7E", far: "#38295C", mid: "#251C46", near: "#140E2A", riverT: "#A8668A", riverB: "#2A2A64", cT: "#34265F", cB: "#9E5784", mist: "#B66A88", rim: "#D69ABB", sail: "#6E4470" }, v: { ca: .78, ga: .85, rl: .12, rr: .80, vg: .40, mt: .50 } },
+    { p: 0.40, c: { s0: "#44609F", s1: "#7F83B5", s2: "#C0A8C8", s3: "#F0BE98", s4: "#F8D6A0", glow: "#EEBB84", far: "#A28CA0", mid: "#61594A", near: "#3A2F2A", riverT: "#F0C694", riverB: "#857FA8", cT: "#F6E2D2", cB: "#E8BAA4", mist: "#F3D4B0", rim: "#F2CE9C", sail: "#FFEBD8" }, v: { ca: .93, ga: .80, rl: .02, rr: .60, vg: .24, mt: .50 } },
+    { p: 0.48, c: { s0: "#3A4A8C", s1: "#6B63A0", s2: "#A98BB8", s3: "#EBB48E", s4: "#F6CE94", glow: "#EAAA78", far: "#82698A", mid: "#4C3B48", near: "#2B2029", riverT: "#E6B08C", riverB: "#6A5F90", cT: "#EBC8C0", cB: "#EBA890", mist: "#EBB898", rim: "#EDB08C", sail: "#F8D6C8" }, v: { ca: .90, ga: 1, rl: .04, rr: .90, vg: .28, mt: .55 } },
+    { p: 0.56, c: { s0: "#2A2F6A", s1: "#4E3E86", s2: "#7E5E9E", s3: "#D69A8E", s4: "#EFB08A", glow: "#DC8E80", far: "#5C3E66", mid: "#3A2844", near: "#211628", riverT: "#D28E94", riverB: "#473C78", cT: "#80588E", cB: "#D88C94", mist: "#DC9A94", rim: "#EAB09C", sail: "#E8BAC2" }, v: { ca: .88, ga: 1, rl: .08, rr: 1, vg: .33, mt: .55 } },
+    { p: 0.64, c: { s0: "#171C56", s1: "#2F2A7A", s2: "#5E3F8E", s3: "#8A6098", s4: "#D69A92", glow: "#C27888", far: "#38295C", mid: "#251C46", near: "#140E2A", riverT: "#AE7690", riverB: "#2A2A64", cT: "#34265F", cB: "#A8648C", mist: "#BC7C8C", rim: "#D8A8B8", sail: "#6E4470" }, v: { ca: .78, ga: .85, rl: .12, rr: .80, vg: .40, mt: .50 } },
     { p: 0.73, c: { s0: "#0A1040", s1: "#161C60", s2: "#2C2878", s3: "#5A3B84", s4: "#9C5580", glow: "#9E4A72", far: "#20255A", mid: "#151A44", near: "#0B0F2F", riverT: "#774977", riverB: "#1B2158", cT: "#1C2260", cB: "#69407F", mist: "#7B4C80", rim: "#A18AC8", sail: "#2A2C66" }, v: { ca: .62, ga: .50, rl: .30, rr: .45, vg: .46, mt: .42 } },
     { p: 0.83, c: { s0: "#0A0A2C", s1: "#15114A", s2: "#231A66", s3: "#35237A", s4: "#4D2F88", glow: "#5B3EA6", far: "#1C1A52", mid: "#120F3A", near: "#0A0820", riverT: "#3A2A78", riverB: "#0E0C34", cT: "#1E1A5A", cB: "#3C2C86", mist: "#2A2278", rim: "#C0A8FF", sail: "#1B1650" }, v: { ca: .50, ga: .20, rl: .55, rr: .20, vg: .50, mt: .32 } },
     { p: 1.00, c: { s0: "#06061C", s1: "#0C0A38", s2: "#16104C", s3: "#231760", s4: "#36226E", glow: "#4A33A0", far: "#17144A", mid: "#0E0B34", near: "#07061C", riverT: "#2A1F68", riverB: "#0A0828", cT: "#181450", cB: "#32267C", mist: "#221C6E", rim: "#CDB8FF", sail: "#140F3E" }, v: { ca: .46, ga: .16, rl: .60, rr: .20, vg: .55, mt: .30 } }
@@ -148,19 +148,19 @@
     "#journey .jr-sun{left:0;top:0;will-change:transform}",
     "#journey .jr-sun i{position:absolute;display:block;border-radius:50%}",
     "#journey .s-h1{inset:-240%;background:radial-gradient(circle,rgba(255,246,206,.95) 0%,rgba(255,228,148,.55) 8%,rgba(255,202,96,.24) 20%,rgba(255,182,72,.09) 38%,rgba(255,170,60,0) 62%);mix-blend-mode:screen}",
-    "#journey .s-h2{inset:-240%;background:radial-gradient(circle,rgba(255,206,164,.92) 0%,rgba(240,148,152,.48) 12%,rgba(200,112,160,.2) 30%,rgba(150,96,176,.08) 48%,rgba(140,96,180,0) 66%);mix-blend-mode:screen;opacity:0}",
+    "#journey .s-h2{inset:-240%;background:radial-gradient(circle,rgba(255,214,166,.92) 0%,rgba(244,168,140,.46) 12%,rgba(206,136,160,.2) 30%,rgba(150,110,180,.08) 48%,rgba(140,100,180,0) 66%);mix-blend-mode:screen;opacity:0}",
     "#journey .s-d{inset:0;background:radial-gradient(circle at 50% 50%,#FFFFFF 0%,#FFFBE8 32%,#FFF0AE 58%,#FFD35E 84%,#FFC23C 100%);box-shadow:0 0 28px 8px rgba(255,222,140,.75),0 0 90px 30px rgba(255,190,80,.35)}",
-    "#journey .s-d2{inset:0;background:radial-gradient(circle at 50% 50%,#FFE2B8 0%,#F4AE8C 62%,#DE8090 100%);opacity:0}",
+    "#journey .s-d2{inset:0;background:radial-gradient(circle at 50% 50%,#FFE6BC 0%,#F6BE8E 62%,#E89A88 100%);opacity:0}",
     "#journey .jr-glow{left:0;top:0;background:radial-gradient(ellipse 50% 100% at 50% 100%,var(--glc,#fff) 0%,rgba(255,255,255,0) 72%);mix-blend-mode:screen;will-change:transform,opacity}",
     "#journey .jr-rays{left:0;top:0;will-change:transform,opacity;mix-blend-mode:screen;-webkit-mask-image:radial-gradient(circle,#000 0%,rgba(0,0,0,.55) 30%,transparent 68%);mask-image:radial-gradient(circle,#000 0%,rgba(0,0,0,.55) 30%,transparent 68%)}",
     "#journey .jr-fl{left:0;top:0;border-radius:50%;mix-blend-mode:screen;will-change:transform,opacity}",
     "#journey .jr-streak{left:0;top:0;height:3px;background:linear-gradient(90deg,transparent,rgba(255,236,190,.85) 50%,transparent);mix-blend-mode:screen;will-change:transform,opacity}",
     "#journey .jr-moon{left:0;top:0;will-change:transform,opacity}",
     "#journey .jr-moon i,#journey .jr-moon canvas{position:absolute;display:block;border-radius:50%}",
-    "#journey .m-halo{inset:-300%;background:radial-gradient(circle,rgba(226,236,255,.55) 0%,rgba(170,196,255,.22) 12%,rgba(120,150,235,.09) 30%,rgba(90,120,220,0) 60%);mix-blend-mode:screen}",
-    "#journey .m-ring{inset:-430%;background:radial-gradient(circle,rgba(0,0,0,0) 57%,rgba(205,220,255,.09) 60%,rgba(205,220,255,.04) 65%,rgba(0,0,0,0) 72%);mix-blend-mode:screen}",
-    "#journey .m-disc{inset:0;width:100%;height:100%;box-shadow:0 0 30px 6px rgba(226,236,255,.42),0 0 110px 36px rgba(150,176,255,.2)}",
-    "#journey .m-warm{inset:0;background:radial-gradient(circle,rgba(255,170,90,.95) 0%,rgba(255,140,70,.8) 100%);mix-blend-mode:multiply}",
+    "#journey .m-halo{inset:-300%;background:radial-gradient(circle,rgba(250,238,255,.6) 0%,rgba(214,186,255,.24) 12%,rgba(160,128,235,.1) 30%,rgba(120,96,220,0) 60%);mix-blend-mode:screen}",
+    "#journey .m-ring{inset:-430%;background:radial-gradient(circle,rgba(0,0,0,0) 57%,rgba(238,212,255,.10) 60%,rgba(238,212,255,.04) 65%,rgba(0,0,0,0) 72%);mix-blend-mode:screen}",
+    "#journey .m-disc{inset:0;width:100%;height:100%;filter:drop-shadow(0 0 14px rgba(252,236,255,.55)) drop-shadow(0 0 46px rgba(196,164,255,.38))}",
+    "#journey .m-warm{inset:-6%;background:radial-gradient(circle,rgba(255,206,164,.85) 0%,rgba(246,168,150,.62) 62%,rgba(236,140,160,0) 72%);mix-blend-mode:normal}",
     "#journey .jr-cloud{left:0;top:0;will-change:transform,opacity;-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}",
     "#journey .jr-svg{display:block;overflow:visible}",
     "#journey .jr-river{left:0;width:100%}",
@@ -255,26 +255,33 @@
   /* the moon: soft maria, craters, limb darkening */
   function drawMoon(cv) {
     var S = cv.width, R = S / 2, x = cv.getContext("2d"), r = rng(77), i;
-    var g = x.createRadialGradient(R * 0.86, R * 0.82, R * 0.08, R, R, R);
-    g.addColorStop(0, "#FFFFFB"); g.addColorStop(0.6, "#F2EEE2"); g.addColorStop(1, "#D2D0CA");
+    x.clearRect(0, 0, S, S);
+    var g = x.createRadialGradient(R * 0.8, R * 0.74, R * 0.05, R, R, R);
+    g.addColorStop(0, "#FFFFFF"); g.addColorStop(0.5, "#FFFBF3"); g.addColorStop(0.85, "#F4EAEF"); g.addColorStop(1, "#E8DCEC");
     x.fillStyle = g; x.beginPath(); x.arc(R, R, R, 0, 6.2832); x.fill();
     x.save(); x.beginPath(); x.arc(R, R, R, 0, 6.2832); x.clip();
-    [[.38, .34, .22, .34], [.56, .29, .16, .3], [.64, .5, .2, .26], [.34, .56, .15, .26], [.5, .7, .13, .2], [.28, .42, .1, .3], [.72, .3, .09, .2]].forEach(function (b) {
+    [[.40, .36, .24, .13], [.60, .30, .17, .11], [.66, .52, .21, .10], [.36, .60, .17, .10], [.52, .76, .13, .08], [.26, .44, .11, .11]].forEach(function (b) {
       var cx = b[0] * S, cy = b[1] * S, rr = b[2] * S, gg = x.createRadialGradient(cx, cy, 0, cx, cy, rr);
-      gg.addColorStop(0, "rgba(118,116,126," + b[3] + ")"); gg.addColorStop(1, "rgba(118,116,126,0)");
+      gg.addColorStop(0, "rgba(150,136,176," + b[3] + ")"); gg.addColorStop(0.6, "rgba(150,136,176," + b[3] * 0.45 + ")"); gg.addColorStop(1, "rgba(150,136,176,0)");
       x.fillStyle = gg; x.beginPath(); x.arc(cx, cy, rr, 0, 6.2832); x.fill();
     });
-    for (i = 0; i < 70; i++) {
-      var a = r() * 6.2832, d = Math.sqrt(r()) * R * 0.93, cx2 = R + Math.cos(a) * d, cy2 = R + Math.sin(a) * d, rr2 = 2 + Math.pow(r(), 2.2) * R * 0.1;
-      var cg = x.createRadialGradient(cx2, cy2, rr2 * 0.1, cx2, cy2, rr2);
-      cg.addColorStop(0, "rgba(96,96,108,.2)"); cg.addColorStop(0.8, "rgba(96,96,108,.09)"); cg.addColorStop(1, "rgba(96,96,108,0)");
+    for (i = 0; i < 26; i++) {
+      var a = r() * 6.2832, d = Math.sqrt(r()) * R * 0.9, cx2 = R + Math.cos(a) * d, cy2 = R + Math.sin(a) * d, rr2 = 3 + Math.pow(r(), 2.4) * R * 0.075;
+      var cg = x.createRadialGradient(cx2, cy2, rr2 * 0.2, cx2, cy2, rr2);
+      cg.addColorStop(0, "rgba(140,126,168,.12)"); cg.addColorStop(0.85, "rgba(140,126,168,.05)"); cg.addColorStop(1, "rgba(140,126,168,0)");
       x.fillStyle = cg; x.beginPath(); x.arc(cx2, cy2, rr2, 0, 6.2832); x.fill();
-      x.strokeStyle = "rgba(255,255,255,.2)"; x.lineWidth = 1; x.beginPath(); x.arc(cx2 - 0.6, cy2 - 0.6, rr2 * 0.85, 3.6, 5.5); x.stroke();
+      x.strokeStyle = "rgba(255,255,255,.28)"; x.lineWidth = 1; x.beginPath(); x.arc(cx2 - 0.5, cy2 - 0.5, rr2 * 0.8, 3.7, 5.4); x.stroke();
     }
-    var lm = x.createRadialGradient(R, R, R * 0.7, R, R, R);
-    lm.addColorStop(0, "rgba(0,0,0,0)"); lm.addColorStop(1, "rgba(30,34,60,.34)");
-    x.fillStyle = lm; x.fillRect(0, 0, S, S);
+    var tm = x.createRadialGradient(R * 0.62, R * 0.58, R * 0.55, R * 0.62, R * 0.58, R * 1.5);
+    tm.addColorStop(0, "rgba(70,48,120,0)"); tm.addColorStop(0.55, "rgba(70,48,120,.05)"); tm.addColorStop(1, "rgba(60,40,110,.26)");
+    x.fillStyle = tm; x.fillRect(0, 0, S, S);
+    x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = S * 0.012; x.beginPath(); x.arc(R, R, R * 0.975, 3.45, 4.95); x.stroke();
     x.restore();
+    x.globalCompositeOperation = "destination-out";
+    var fe = x.createRadialGradient(R, R, R * 0.93, R, R, R);
+    fe.addColorStop(0, "rgba(0,0,0,0)"); fe.addColorStop(1, "rgba(0,0,0,.92)");
+    x.fillStyle = fe; x.fillRect(0, 0, S, S);
+    x.globalCompositeOperation = "source-over";
   }
 
   /* a faint Milky Way band, drawn once into a canvas */
@@ -484,6 +491,12 @@
     "#journey.jr-rm .jr-mem{margin-left:auto;margin-right:auto}"
   ].join("\n");
 
+  CSS += [
+    "#journey .m-glint{position:absolute;left:-2%;top:-2%;width:34%;height:34%;opacity:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,252,246,.95) 50%,rgba(255,255,255,0)) 50% 50%/100% 1.5px no-repeat,linear-gradient(180deg,rgba(255,255,255,0),rgba(255,252,246,.95) 50%,rgba(255,255,255,0)) 50% 50%/1.5px 100% no-repeat;animation:jr-glint 5.4s ease-in-out infinite}",
+    "@keyframes jr-glint{0%,55%,100%{opacity:0;transform:scale(.6) rotate(0deg)}72%{opacity:.95;transform:scale(1) rotate(12deg)}88%{opacity:0;transform:scale(.7) rotate(24deg)}}",
+    "@media (prefers-reduced-motion:reduce){#journey .m-glint{animation:none;opacity:.5}}"
+  ].join("\n");
+
   /* ----------------------------------------------------- the markup */
   function markup() {
     var m = [];
@@ -494,8 +507,8 @@
     m.push('<div class="jr-l jr-glow" data-r="glow"></div>');
     m.push('<div class="jr-l jr-rays" data-r="rays"></div>');
     m.push('<div class="jr-l jr-sun" data-r="sun"><i class="s-h1"></i><i class="s-h2"></i><i class="s-d"></i><i class="s-d2"></i></div>');
-    m.push('<div class="jr-l jr-moon" data-r="moon"><i class="m-ring"></i><i class="m-halo"></i><canvas class="m-disc" width="320" height="320"></canvas><i class="m-warm"></i></div>');
     m.push('<div class="jr-l" data-r="clouds" style="inset:0"></div>');
+    m.push('<div class="jr-l jr-moon" data-r="moon"><i class="m-ring"></i><i class="m-halo"></i><canvas class="m-disc" width="320" height="320"></canvas><i class="m-warm"></i><i class="m-glint"></i></div>');
     m.push('<div class="jr-l" data-r="far"></div>');
     m.push('<div class="jr-l jr-river" data-r="river"><canvas class="jr-l" data-r="water"></canvas></div>');
     m.push('<div class="jr-l jr-mist" data-r="mist"></div>');
@@ -511,13 +524,13 @@
 
     m.push('<div class="jr-text">');
     m.push('<div class="jr-tx" data-r="t1" style="padding-top:12vh">' +
-      '<p class="jr-k" data-r="k1" style="margin-bottom:.9rem">' + bi("A day, just for you", "يوم كله ليكي", "jr-k") + "</p>" +
+      '<p class="jr-k" data-r="k1" style="margin-bottom:.9rem">' + bi("A little celebration", "احتفال صغير", "jr-k") + "</p>" +
       '<h2 style="margin:0;font-weight:400"><span class="jr-en"><span class="ln"><span class="jr-hb">Happy Birthday</span></span><span class="ln"><span class="jr-nm">Remas</span></span></span>' +
       '<span class="jr-ar" dir="rtl" lang="ar"><span class="ln"><span class="jr-hb">كل سنة وإنتي طيبة</span></span><span class="ln"><span class="jr-nm">يا ريماس</span></span></span></h2>' +
-      '<p class="jr-sub" data-r="sub1">' + bi("Today, the sun rose just for you.", "النهارده الشمس طلعت عشانك.") + "</p></div>");
+      '<p class="jr-sub" data-r="sub1">' + bi("Another year older, and still our Remas.", "سنة كمان، ولسه إنتي ريماس بتاعتنا.") + "</p></div>");
     m.push('<div class="jr-tx" data-r="gl" style="padding-top:6vh"><p class="jr-gl">' +
-      bi('<span class="ln"><span>Some days are made of</span></span><span class="ln"><span>small, golden moments.</span></span>',
-        '<span class="ln"><span>فيه أيام بتتعمل من</span></span><span class="ln"><span>لحظات صغيرة دهبية.</span></span>') + "</p></div>");
+      bi('<span class="ln"><span>Some days are for cake,</span></span><span class="ln"><span>family and silly jokes.</span></span>',
+        '<span class="ln"><span>فيه أيام للتورتة</span></span><span class="ln"><span>والعيلة والضحك.</span></span>') + "</p></div>");
     PHOTOS.forEach(function (ph, i) {
       m.push('<figure class="jr-mem" data-r="m' + i + '"><div class="jr-ph"><img src="' + ph.src + '" alt="" decoding="async" draggable="false"><figcaption class="jr-cap">' +
         bi('<span class="ln"><span>' + esc(ph.en) + "</span></span>", '<span class="ln"><span>' + esc(ph.ar) + "</span></span>") + "</figcaption></div></figure>");
@@ -525,12 +538,12 @@
     m.push('<div class="jr-tx" data-r="t3" style="padding-bottom:6vh"><h3 class="jr-big" style="margin:0;font-weight:500">' +
       bi(lines(["Every day eventually", "becomes night,"]), lines(["كل يوم في الآخر", "بيبقى ليل،"])) + "</h3></div>");
     m.push('<div class="jr-tx" data-r="t4" style="padding-bottom:10vh"><h3 class="jr-big night" style="margin:0;font-weight:500">' +
-      bi(lines(["but some people make", "every moment feel", "like sunshine."]), lines(["بس فيه ناس بتخلّي", "كل لحظة زي", "ضوء الشمس."])) + "</h3></div>");
+      bi(lines(["but good family makes", "every day a little", "brighter."]), lines(["بس العيلة الحلوة", "بتخلّي كل يوم", "أحلى شوية."])) + "</h3></div>");
     m.push('<div class="jr-tx" data-r="t5" style="padding-top:10vh">' +
       '<p class="jr-k" data-r="k5" style="color:#EEF3FF">' + bi("Happy Birthday", "كل سنة وإنتي طيبة", "jr-k") + "</p>" +
-      '<h2 style="margin:0;font-weight:400"><span class="jr-en"><span class="ln"><span class="jr-dr">Dr. Remas</span></span></span>' +
-      '<span class="jr-ar" dir="rtl" lang="ar"><span class="ln"><span class="jr-dr">دكتورة ريماس</span></span></span></h2>' +
-      '<p class="jr-fine" data-r="fine5">' + bi("Wishing you a year full of joy and success.", "بتمنّالك سنة كلها فرحة ونجاح.") + "</p></div>");
+      '<h2 style="margin:0;font-weight:400"><span class="jr-en"><span class="ln"><span class="jr-dr">Remas</span></span></span>' +
+      '<span class="jr-ar" dir="rtl" lang="ar"><span class="ln"><span class="jr-dr">ريماس</span></span></span></h2>' +
+      '<p class="jr-fine" data-r="fine5">' + bi("Wishing you a year of joy, laughter and good grades.", "بتمنّالك سنة كلها فرحة وضحك ودرجات حلوة.") + "</p></div>");
     m.push("</div>");
     m.push('<div class="jr-l jr-hud" data-r="hud" aria-hidden="true"><div class="jr-time" data-r="time"></div><div class="jr-phase" data-r="phase"></div></div>');
     m.push('<div class="jr-l jr-hint" data-r="hint" aria-hidden="true"><span class="jr-en">Scroll, and let time pass</span><span class="jr-ar" dir="rtl" lang="ar">انزلي… وسيبي الوقت يعدّي</span><b></b></div>');
@@ -584,7 +597,7 @@
 
     /* static artwork, generated once */
     drawMoon(E.moon.querySelector(".m-disc"));
-    E.far.innerHTML = farSVG(); E.mid.innerHTML = midSVG(); E.boat.innerHTML = swansSVG();
+    E.far.innerHTML = farSVG(); E.mid.innerHTML = midSVG(); E.boat.innerHTML = "";
     E.nearL.innerHTML = bankSVG(0); E.nearR.innerHTML = bankSVG(1); E.nearR.firstChild.style.transform = "scaleX(-1)"; E.grass.innerHTML = grassSVG();
     E.rays.style.backgroundImage = raysGradient(3);
 
@@ -613,15 +626,16 @@
       motes.push({ x: mr(), y: fly ? 0.62 + mr() * 0.38 : mr(), vy: fly ? 3 + mr() * 7 : 5 + mr() * 12, sp: 0.4 + mr() * 1.1, ph: mr() * 6.28, r: fly ? 1.8 + mr() * 1.8 : 1.4 + mr() * 2.6, a: 0.45 + mr() * 0.55, fly: fly, c: mr() < 0.55 ? 0 : 1 });
     }
     /* sunset magic: a little flock of glowing wish-hearts floats up over the water */
-    function heartSprite(r, g, b) {
+    function heartSprite(r, g, b) {   /* (name kept) now a soft little star */
       var n = 64, cv = document.createElement("canvas"); cv.width = cv.height = n; var x = cv.getContext("2d");
       var gl = x.createRadialGradient(n / 2, n / 2, 2, n / 2, n / 2, n / 2);
-      gl.addColorStop(0, "rgba(" + r + "," + g + "," + b + ",.55)"); gl.addColorStop(0.5, "rgba(" + r + "," + g + "," + b + ",.14)"); gl.addColorStop(1, "rgba(" + r + "," + g + "," + b + ",0)");
+      gl.addColorStop(0, "rgba(" + r + "," + g + "," + b + ",.5)"); gl.addColorStop(0.5, "rgba(" + r + "," + g + "," + b + ",.12)"); gl.addColorStop(1, "rgba(" + r + "," + g + "," + b + ",0)");
       x.fillStyle = gl; x.fillRect(0, 0, n, n);
-      x.save(); x.translate(n / 2, n / 2 + 3); x.beginPath();
-      x.moveTo(0, 10); x.bezierCurveTo(-24, -5, -12, -22, 0, -10); x.bezierCurveTo(12, -22, 24, -5, 0, 10); x.closePath();
-      var hg = x.createLinearGradient(0, -14, 0, 10); hg.addColorStop(0, "rgba(255,246,236,.98)"); hg.addColorStop(1, "rgba(" + r + "," + g + "," + b + ",.95)");
-      x.fillStyle = hg; x.fill(); x.restore();
+      x.save(); x.translate(n / 2, n / 2); x.beginPath();
+      for (var q = 0; q < 10; q++) { var rad = q % 2 ? 9 : 21, an = -1.5708 + q * 0.62832; x.lineTo(Math.cos(an) * rad, Math.sin(an) * rad); }
+      x.closePath(); x.lineJoin = "round"; x.lineWidth = 2.6;
+      var hg = x.createLinearGradient(0, -21, 0, 16); hg.addColorStop(0, "rgba(255,250,238,.98)"); hg.addColorStop(1, "rgba(" + r + "," + g + "," + b + ",.96)");
+      x.fillStyle = hg; x.strokeStyle = "rgba(" + r + "," + g + "," + b + ",.95)"; x.stroke(); x.fill(); x.restore();
       return cv;
     }
     function sparkSprite() {
@@ -633,16 +647,26 @@
       x.moveTo(n / 2, 3); x.lineTo(n / 2, n - 3); x.moveTo(3, n / 2); x.lineTo(n - 3, n / 2); x.stroke();
       return cv;
     }
-    var sprHeartA = heartSprite(236, 150, 170), sprHeartB = heartSprite(214, 176, 246), sprHeartC = heartSprite(246, 200, 150), sprSpark = sparkSprite();
-    function petalSprite() {
-      var n = 48, cv = document.createElement("canvas"); cv.width = cv.height = n; var x = cv.getContext("2d");
-      var g = x.createLinearGradient(8, 6, 38, 42); g.addColorStop(0, "rgba(255,228,232,.98)"); g.addColorStop(1, "rgba(232,140,168,.9)");
-      x.fillStyle = g; x.beginPath(); x.moveTo(24, 5); x.bezierCurveTo(40, 11, 43, 31, 24, 43); x.bezierCurveTo(5, 31, 8, 11, 24, 5); x.closePath(); x.fill();
-      x.strokeStyle = "rgba(255,250,250,.55)"; x.lineWidth = 1; x.beginPath(); x.moveTo(24, 9); x.quadraticCurveTo(26, 24, 24, 40); x.stroke();
+    var sprHeartA = heartSprite(246, 200, 110), sprHeartB = heartSprite(196, 176, 248), sprHeartC = heartSprite(255, 232, 190), sprSpark = sparkSprite();
+    function confSprite(col) {
+      var cv = document.createElement("canvas"); cv.width = 24; cv.height = 40; var x = cv.getContext("2d");
+      x.fillStyle = col; x.fillRect(2, 2, 20, 36);
+      x.fillStyle = "rgba(255,255,255,.28)"; x.fillRect(2, 2, 20, 11);
       return cv;
     }
-    var sprPetal = petalSprite(), petals = [], pr = rng(77), np = S.mobile ? 9 : 16;
-    for (i = 0; i < np; i++) petals.push({ x: pr() * 1.1 - 0.05, y: pr() * 1.1 - 0.1, vy: 14 + pr() * 14, vx: 10 + pr() * 14, sw: 14 + pr() * 22, sp: 0.5 + pr() * 0.8, ph: pr() * 6.28, sz: 12 + pr() * 12, rot: pr() * 6.28, vr: (pr() - 0.5) * 1.6 });
+    var sprConf = ["#F4C25B", "#B49CEC", "#7FCFC2", "#F29A86", "#FFF3DC"].map(confSprite), petals = [], pr = rng(77), np = S.mobile ? 12 : 22;
+    for (i = 0; i < np; i++) petals.push({ c: i % 5, x: pr() * 1.1 - 0.05, y: pr() * 1.1 - 0.1, vy: 16 + pr() * 16, vx: 6 + pr() * 12, sw: 12 + pr() * 22, sp: 0.6 + pr() * 1.0, ph: pr() * 6.28, sz: 12 + pr() * 9, rot: pr() * 6.28, vr: (pr() - 0.5) * 2.2 });
+    function balloonSprite(col, hi) {
+      var cv = document.createElement("canvas"); cv.width = 64; cv.height = 84; var x = cv.getContext("2d");
+      var g = x.createRadialGradient(24, 26, 4, 32, 36, 34); g.addColorStop(0, hi); g.addColorStop(1, col);
+      x.fillStyle = g; x.beginPath(); x.moveTo(32, 74); x.bezierCurveTo(6, 52, 2, 34, 10, 20); x.bezierCurveTo(18, 4, 46, 4, 54, 20); x.bezierCurveTo(62, 34, 58, 52, 32, 74); x.closePath(); x.fill();
+      x.fillStyle = col; x.beginPath(); x.moveTo(32, 73); x.lineTo(26, 82); x.lineTo(38, 82); x.closePath(); x.fill();
+      x.strokeStyle = "rgba(255,255,255,.55)"; x.lineWidth = 2.2; x.beginPath(); x.arc(30, 32, 20, 3.5, 4.4); x.stroke();
+      return cv;
+    }
+    var sprBal = [["#A98BE0", "#E4D8FA"], ["#F2C66D", "#FFF0C8"], ["#7FCFC2", "#D8F4EE"], ["#F29A86", "#FFDCD2"], ["#C4B2F2", "#F2ECFF"]].map(function (c) { return balloonSprite(c[0], c[1]); });
+    var balloons = [], br = rng(303), nb = S.mobile ? 5 : 8;
+    for (i = 0; i < nb; i++) balloons.push({ c: i % 5, x: 0.08 + (i + br() * 0.6) / nb * 0.86, y: 0.35 + br() * 0.8, vy: 7 + br() * 7, sw: 8 + br() * 14, sp: 0.4 + br() * 0.5, ph: br() * 6.28, sz: 40 + br() * 22 });
     var hearts = [], hr = rng(1412), nh = S.mobile ? 9 : 16, ns = S.mobile ? 14 : 26;
     for (i = 0; i < nh; i++) hearts.push({ x: 0.08 + hr() * 0.84, y: 0.55 + hr() * 0.55, vy: 9 + hr() * 12, sw: 10 + hr() * 22, sp: 0.5 + hr() * 0.8, ph: hr() * 6.28, sz: 34 + hr() * 30, k: i % 3, rot: (hr() - 0.5) * 0.5 });
     var sparks = [];
@@ -774,14 +798,14 @@
       S.mx = mx; S.my = my; S.moonVis = sstep(0.62, 0.7, p);
       E.moon.style.transform = "translate3d(" + (mx - S.Dm / 2).toFixed(1) + "px," + (my - S.Dm / 2).toFixed(1) + "px,0) scale(" + ms.toFixed(3) + ")";
       E.moon.style.opacity = sstep(0.6, 0.64, p).toFixed(3); E.moon.style.visibility = p < 0.6 ? "hidden" : "visible";
-      moonWarm.style.opacity = (0.85 * (1 - sstep(0.66, 0.86, p))).toFixed(3);
+      moonWarm.style.opacity = (0.7 * (1 - sstep(0.66, 0.86, p))).toFixed(3);
       moonHalo.style.opacity = lerp(0.25, 1, sstep(0.66, 0.9, p)).toFixed(3);
       S.lightMoon = sstep(0.7, 0.86, p);
 
       /* stars, milky way, fireworks, motes */
       S.dark = sstep(0.58, 0.86, p); S.fw = sstep(0.9, 0.95, p);
       E.mw.style.opacity = (sstep(0.74, 0.92, p) * 0.9).toFixed(3);
-      S.dustAmt = lerp(0.22, 0.5, sstep(0.2, 0.5, p)) * (1 + 0.5 * sstep(0.7, 0.9, p)); S.flyAmt = sstep(0.5, 0.78, p); S.magicAmt = seg(0.33, 0.45, p) * (1 - seg(0.62, 0.72, p)); S.petalAmt = seg(0.12, 0.24, p) * (1 - seg(0.50, 0.62, p));
+      S.dustAmt = lerp(0.22, 0.5, sstep(0.2, 0.5, p)) * (1 + 0.5 * sstep(0.7, 0.9, p)); S.flyAmt = sstep(0.5, 0.78, p); S.magicAmt = seg(0.33, 0.45, p) * (1 - seg(0.62, 0.72, p)); S.petalAmt = seg(0.10, 0.22, p) * (1 - seg(0.55, 0.66, p)); S.balloonAmt = 1 - seg(0.40, 0.52, p);
 
       /* clouds, mist, vignette */
       var cT = css(pc(vec, "cT")), cB = css(pc(vec, "cB")), warm = pc(vec, "glow"), near = (0.15 + 0.7 * sstep(0.3, 0.5, p)) * (1 - sstep(0.56, 0.68, p)), ca = clamp(pv(vec, "ca"), 0, 1);
@@ -918,8 +942,8 @@
     }
     function drawFx(t, dt) {
       var c = fctx, W = S.W, H = S.H, dust = S.dustAmt, fly = S.flyAmt;
-      var mg = S.magicAmt || 0, pa = S.petalAmt || 0;
-      if (dust < 0.01 && fly < 0.01 && mg < 0.01 && pa < 0.01) { if (S.fxOn) { c.clearRect(0, 0, W, H); S.fxOn = false; } return; }
+      var mg = S.magicAmt || 0, pa = S.petalAmt || 0, ba = S.balloonAmt || 0;
+      if (dust < 0.01 && fly < 0.01 && mg < 0.01 && pa < 0.01 && ba < 0.01) { if (S.fxOn) { c.clearRect(0, 0, W, H); S.fxOn = false; } return; }
       S.fxOn = true; c.clearRect(0, 0, W, H); c.globalCompositeOperation = "lighter";
       var night = S.p > 0.72, k, m, x, y, a, sz, spr;
       for (k = 0; k < motes.length; k++) {
@@ -932,6 +956,17 @@
         sz = m.r * (m.fly ? 7 : 5); c.globalAlpha = clamp(a, 0, 1);
         c.drawImage(spr, x - sz / 2, y - sz / 2, sz, sz);
       }
+      if (ba > 0.01) {
+        for (k = 0; k < balloons.length; k++) {
+          m = balloons[k];
+          m.y -= m.vy * dt / H; if (m.y < -0.2) { m.y = 1.12; m.x = 0.08 + Math.random() * 0.84; }
+          x = m.x * W + Math.sin(t * m.sp + m.ph) * m.sw; y = m.y * H;
+          sz = m.sz; c.globalAlpha = clamp(ba * 0.92, 0, 1);
+          c.strokeStyle = "rgba(255,255,255,.55)"; c.lineWidth = 1; c.beginPath(); c.moveTo(x, y + sz * 0.5);
+          c.bezierCurveTo(x + 5, y + sz * 0.8, x - 7, y + sz * 1.0, x + 2, y + sz * 1.35); c.stroke();
+          c.drawImage(sprBal[m.c], x - sz * 0.38, y - sz * 0.5, sz * 0.76, sz);
+        }
+      }
       if (pa > 0.01) {
         for (k = 0; k < petals.length; k++) {
           m = petals[k];
@@ -940,11 +975,11 @@
           x = m.x * W + Math.sin(t * m.sp + m.ph) * m.sw; y = m.y * H;
           sz = m.sz * (0.55 + 0.45 * Math.abs(Math.cos(t * m.sp * 1.3 + m.ph)));
           c.globalAlpha = clamp(pa * 0.9, 0, 1);
-          c.save(); c.translate(x, y); c.rotate(m.rot); c.drawImage(sprPetal, -m.sz / 2, -sz / 2, m.sz, sz); c.restore();
+          c.save(); c.translate(x, y); c.rotate(m.rot); c.drawImage(sprConf[m.c], -m.sz * 0.32, -sz * 0.5, m.sz * 0.64, sz); c.restore();
         }
       }
       if (mg > 0.01) {
-        var hs, hsz, hk;
+        var hs, hsz, hk; c.globalCompositeOperation = "lighter";
         for (k = 0; k < hearts.length; k++) {
           m = hearts[k];
           m.y -= m.vy * dt / H; if (m.y < -0.06) { m.y = 1.05; m.x = 0.08 + Math.random() * 0.84; }

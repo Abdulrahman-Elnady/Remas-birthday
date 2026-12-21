@@ -9,17 +9,37 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="For Remas" />
     <meta name="format-detection" content="telephone=no" />
-    <meta property="og:title" content="A gift for Dr. Remas" />
-    <meta property="og:description" content="Open your birthday gift." />
+    <meta name="description" content="A little birthday gift, made just for you." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="A birthday gift for Remas" />
+    <meta property="og:description" content="Open it when you are ready." />
+    <meta property="og:image" content="https://abdulrahman-elnady.github.io/Remas-birthday/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://abdulrahman-elnady.github.io/Remas-birthday/og-image.jpg" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>Happy Birthday, Remas</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E" />
-    <script src="./config.js"></script>
-    <script src="./sky-data.js"></script>
-    <script src="./sky86.js"></script>
-    <script src="./journey112.js"></script>
-    <script type="module" crossorigin src="./assets/index-lag114.js"></script>
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/cormorant-garamond-latin-400-normal-B-1hWBU7.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/pinyon-script-latin-400-normal-HCoaxbyT.woff2" />
+    <script>
+      /* Canvas pixel cap on touch phones: a 3x iPhone screen was painting 4x the pixels for no visible gain. */
+      (function () {
+        try {
+          if (!matchMedia("(pointer: coarse)").matches) return;
+          var real = window.devicePixelRatio || 1;
+          if (real <= 1.75) return;
+          Object.defineProperty(window, "devicePixelRatio", { configurable: true, get: function () { return 1.75; } });
+        } catch (e) {}
+      })();
+    </script>
+    <script defer src="./config.js"></script>
+    <script defer src="./sky-data.js"></script>
+    <script defer src="./sky86.js"></script>
+    <script defer src="./journey112.js"></script>
+    <script type="module" crossorigin src="./assets/index-lag115.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-facet111.css">
     <script>
       /* Visit ping: sends a private push notification (ntfy.sh) when the site is opened.
@@ -47,6 +67,16 @@
           }).catch(function () {});
         } catch (e) {}
       })();
+    </script>
+    <script>
+      /* Offline + faster repeat opens. Registers after load; never reloads the page. */
+      if ("serviceWorker" in navigator && location.protocol === "https:") {
+        addEventListener("load", function () {
+          (window.requestIdleCallback || function (f) { setTimeout(f, 1500); })(function () {
+            navigator.serviceWorker.register("./sw.js").catch(function () {});
+          });
+        });
+      }
     </script>
   </head>
   <body>

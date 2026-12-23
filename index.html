@@ -9,7 +9,6 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="For Remas" />
     <meta name="format-detection" content="telephone=no" />
-    <meta name="robots" content="noindex, nofollow" />
     <meta name="description" content="A little birthday gift, made just for you." />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="A birthday gift for Remas" />
@@ -39,8 +38,8 @@
     <script defer src="./config.js"></script>
     <script defer src="./sky-data.js"></script>
     <script defer src="./sky86.js"></script>
-    <script defer src="./journey117.js"></script>
-    <script type="module" crossorigin src="./assets/index-r117.js"></script>
+    <script defer src="./journey112.js"></script>
+    <script type="module" crossorigin src="./assets/index-lag115.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-facet111.css">
     <script>
       /* Visit ping: sends a private push notification (ntfy.sh) when the site is opened.
@@ -79,25 +78,8 @@
         });
       }
     </script>
-    <style>
-      /* portrait appears once, in the doors reveal */
-      div:has(> .hero-copy) > :not(.hero-copy){display:none!important}
-      div:has(> .hero-copy){grid-template-columns:1fr!important;max-width:44rem!important}
-      #plate{display:none!important}
-      /* passport badge waits until she starts scrolling */
-      .rx-badge{transition:opacity .4s,visibility .4s}
-      html:not(.rx-scrolled) .rx-badge{opacity:0!important;visibility:hidden}
-      /* smaller pop-ups and stamps */
-      .rx-pager{max-width:17.5rem!important;padding:.35rem .6rem!important;border-radius:.8rem!important}
-      .rx-pager>span:first-child{font-size:.56rem!important}
-      .rx-pager>span+span{font-size:.72rem!important}
-      .rx-seal{width:74px!important;height:74px!important}
-      .rx-stamp p{font-size:.55rem!important;letter-spacing:.18em!important;padding:.15rem .45rem!important}
-      .rx-stamp>div{align-items:flex-start!important}
-    </style>
   </head>
   <body>
-    <script>addEventListener("scroll",function(){document.documentElement.classList.toggle("rx-scrolled",scrollY>innerHeight*.35)},{passive:true});</script>
     <div id="root"></div>
   </body>
 </html>

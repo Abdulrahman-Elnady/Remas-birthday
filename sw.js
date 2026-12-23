@@ -1,5 +1,5 @@
-/* Remas gift site service worker. Version 98dd594def (changes whenever any file changes). */
-const VER = "98dd594def";
+/* Remas gift site service worker. Version 7e0fd08428 (changes whenever any file changes). */
+const VER = "7e0fd08428";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",
@@ -7,13 +7,13 @@ const PRECACHE = [
  "config.js",
  "sky-data.js",
  "sky86.js",
- "journey117.js",
+ "journey112.js",
  "astronomy.min.js",
  "manifest.webmanifest",
  "icon-180.png",
  "icon-192.png",
  "icon-512.png",
- "assets/index-r117.js",
+ "assets/index-lag115.js",
  "assets/index-facet111.css",
  "assets/cormorant-garamond-latin-400-italic-Dc_OZ8oc.woff2",
  "assets/cormorant-garamond-latin-400-normal-B-1hWBU7.woff2",

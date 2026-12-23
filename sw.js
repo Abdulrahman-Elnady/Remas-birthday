@@ -1,5 +1,5 @@
-/* Remas gift site service worker. Version 7e0fd08428 (changes whenever any file changes). */
-const VER = "7e0fd08428";
+/* Remas gift site service worker. Version bcc2c99ee1 (changes whenever any file changes). */
+const VER = "bcc2c99ee1";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",
@@ -8,6 +8,10 @@ const PRECACHE = [
  "sky-data.js",
  "sky86.js",
  "journey112.js",
+ "lenis.css",
+ "lenis-1.3.30.min.js",
+ "smooth.js",
+ "magic.js",
  "astronomy.min.js",
  "manifest.webmanifest",
  "icon-180.png",

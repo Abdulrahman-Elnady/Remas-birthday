@@ -30,7 +30,7 @@
       mx.lineTo(px * 50 / 840, py * 87 / 1456);
     }
     mx.fill();
-    photo = canvas(IW, IH); var p = photo.getContext("2d");
+    photo = canvas(996, 1726); var p = photo.getContext("2d"); p.scale(996 / IW, 1726 / IH);
     var mid = canvas(150, 261); mid.getContext("2d").drawImage(m, 0, 0, 150, 261);
     p.imageSmoothingQuality = "high"; p.drawImage(mid, 0, 0, IW, IH);
     p.globalCompositeOperation = "source-in"; p.drawImage(img, 0, 0, IW, IH);
@@ -38,7 +38,12 @@
     var g = p.createLinearGradient(0, IH * .6, 0, IH * .97);
     g.addColorStop(0, "#000"); g.addColorStop(1, "rgba(0,0,0,0)");
     p.fillStyle = g; p.fillRect(0, 0, IW, IH);
-    var d = p.getImageData(0, 0, IW, IH).data; P = [];
+    p.save(); p.translate(IW * .49, IH * .4); p.scale(IW * .5, IH * .5);
+    var v = p.createRadialGradient(0, 0, .5, 0, 0, 1.04);
+    v.addColorStop(0, "#000"); v.addColorStop(.55, "rgba(0,0,0,.75)"); v.addColorStop(.96, "rgba(0,0,0,0)");
+    p.fillStyle = v; p.fillRect(-3, -3, 6, 6); p.restore();
+    var sm = canvas(IW, IH).getContext("2d"); sm.drawImage(photo, 0, 0, IW, IH);
+    var d = sm.getImageData(0, 0, IW, IH).data; P = [];
     for (var y = 5; y < IH; y += 10) for (var xx = 5; xx < IW; xx += 9) {
       var k = (y * IW + xx) * 4; if (d[k + 3] < 25) continue;
       P.push({ x: xx + rnd(-1.5, 1.5), y: y + rnd(-1.5, 1.5), a: rnd(0, 6.3), r: rnd(120, 620), d: rnd(0, .3) + y / IH * .25,
@@ -61,9 +66,9 @@
     var halo = x.createRadialGradient(fx, fy, 10, fx, fy, IH * S * .55);
     halo.addColorStop(0, "rgba(232,196,230," + (.34 * sh + .08) + ")"); halo.addColorStop(.5, "rgba(150,110,190,.13)"); halo.addColorStop(1, "rgba(0,0,0,0)");
     x.fillStyle = halo; x.fillRect(0, 0, W, H);
-    var zk = still ? 0 : ease((t - 6) / 9), z = 1 + 1.5 * zk + .012 * Math.sin(t * .7);
+    var zk = still ? 0 : ease((t - 6) / 9), z = 1 + .8 * zk + .012 * Math.sin(t * .7);
     x.save(); x.translate((W / 2 - fx) * zk, (H * .44 - fy) * zk); x.translate(fx, fy); x.scale(z, z); x.translate(-fx, -fy); x.translate(OX, OY); x.scale(S, S);
-    x.globalAlpha = sh * .96; x.drawImage(photo, 0, 0);
+    x.globalAlpha = sh * .96; x.imageSmoothingQuality = "high"; x.drawImage(photo, 0, 0, IW, IH);
     var sweep = ((t - 4) % 6) / 2.5 * (IW + IH) - 100;
     for (i = 0; i < P.length; i++) {
       var q = P[i], e = ease((t - q.d * 2.4) / 2.6), s = 1 - e, a = q.a + s * 4 + t * .3;

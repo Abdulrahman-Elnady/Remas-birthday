@@ -1,5 +1,5 @@
 /* Remas gift site service worker. Version e6e0d61446 (changes whenever any file changes). */
-const VER = "5b380f9762";
+const VER = "f120928c0c";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",

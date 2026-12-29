@@ -1022,7 +1022,7 @@
           defaults: { ease: "none" },
           scrollTrigger: {
             trigger: stage, start: "top top", pin: true, anticipatePin: 1, invalidateOnRefresh: true, id: "journey",
-            end: function () { return "+=" + Math.round(stage.offsetHeight * (S.mobile ? 5.4 : 6.2)); },
+            end: function () { return "+=" + Math.round(stage.offsetHeight * (S.mobile ? 3.8 : 4.4)); },
             scrub: (window.matchMedia && matchMedia("(pointer:coarse)").matches) ? 0.5 : 0.9
           }
         });

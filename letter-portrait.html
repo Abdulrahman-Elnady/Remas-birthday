@@ -123,17 +123,17 @@ function frame(now){
   t+=Math.min(.25,(now-last)/1000);last=now;
   const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth*dpr|0,h=innerHeight*dpr|0;
   if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}
-  // 0-4s drift, 4-12s formation, 12-15s portrait, 15-33s zoom
-  const form=still?1:clamp((t-4)/8),z=still?0:smooth((t-15)/18);
+  // 0-1s drift, 1-9s formation, 9-12s portrait, 12-30s zoom
+  const form=still?1:clamp((t-1)/8),z=still?0:smooth((t-12)/18);
   const s0=Math.min(w/300,h/500),s1=Math.min(w,h)/20;
-  const sc=s0*Math.pow(s1/s0,z)*(1+.025*smooth((t-10)/5));
+  const sc=s0*Math.pow(s1/s0,z)*(1+.025*smooth((t-7)/5));
   const k=(1-z)*s0/(s0*Math.pow(s1/s0,z));
   gl.clearColor(.012,.012,.02,1);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.uniform2f(U.uRes,w,h);
   gl.uniform2f(U.uCam,EYE[0]+(170-EYE[0])*k,EYE[1]+(250-EYE[1])*k);
   gl.uniform1f(U.uScale,sc);gl.uniform1f(U.uTime,t);gl.uniform1f(U.uForm,form);gl.uniform1f(U.uZoom,z);
   gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,data.length/12);
-  document.body.classList.toggle('end',t>(still?3:37));
+  document.body.classList.toggle('end',t>(still?3:34));
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);

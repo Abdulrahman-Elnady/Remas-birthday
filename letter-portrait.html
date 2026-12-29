@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Remas, letter by letter</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,300&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#030305;color:#f3ece2;font-family:'Cormorant Garamond',Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%}
+#veil{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(0,0,0,.75))}
+#msg{position:fixed;left:0;right:0;bottom:0;padding:22vh 8vw calc(9vh + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.88) 65%);opacity:0;transition:opacity 3s;pointer-events:none}
+#msg p{margin:0;font-size:clamp(24px,4.4vw,44px);font-style:italic;font-weight:300;text-shadow:0 0 24px rgba(255,222,185,.5)}
+#msg small{display:block;margin-top:14px;font-size:clamp(16px,2vw,20px);opacity:.75}
+#again{position:fixed;top:calc(14px + env(safe-area-inset-top));right:16px;background:none;border:0;color:#f3ece2;font:18px 'Cormorant Garamond',serif;opacity:0;transition:opacity 2s;pointer-events:none;cursor:pointer}
+.end #msg{opacity:1}.embed #again,html.embed #veil{display:none}.end #again{opacity:.6;pointer-events:auto}
+</style>
+</head>
+<body>
+<canvas id="c" role="img" aria-label="A portrait of Remas made from the letters of her name"></canvas>
+<div id="veil"></div>
+<div id="msg"><p>Every little letter spells something beautiful.</p><small>Remas, however close I look, it is still you.</small></div>
+<button id="again">Watch again</button>
+<script>
+if(location.search.includes("embed"))document.documentElement.className="embed";
+const PHOTO="./study/remas-letters.jpg",NAME="REMAS";
+const EYE=[204,184],FACE=[169,232];
+// fine-detail ellipses in photo pixels: x, y, rx, ry, letter cell
+const FINE=[[204,184,27,17,.55],[124,188,27,17,.75],[175,281,38,20,.85],[170,232,24,28,1]];
+const cv=document.getElementById('c'),gl=cv.getContext('webgl2',{antialias:true,alpha:false});
+const img=new Image();img.onload=start;img.src=PHOTO;
+
+function start(){
+if(!gl){document.querySelector('#msg p').textContent='This browser cannot draw the portrait.';document.body.className='end';return}
+const W=img.width,H=img.height,o=document.createElement('canvas');o.width=W;o.height=H;
+const ox=o.getContext('2d',{willReadFrequently:true});ox.drawImage(img,0,0);
+const px=ox.getImageData(0,0,W,H).data;
+const sample=(x,y)=>{x=Math.min(W-1.001,Math.max(0,x));y=Math.min(H-1.001,Math.max(0,y));
+  const x0=x|0,y0=y|0,a=x-x0,b=y-y0,i=(y0*W+x0)*4;
+  return [0,1,2].map(k=>(px[i+k]*(1-a)*(1-b)+px[i+4+k]*a*(1-b)+px[i+W*4+k]*(1-a)*b+px[i+W*4+4+k]*a*b)/255)};
+const data=[],rnd=Math.random;
+function add(x,y,cell,n,w=1,under=0){
+  let [r,g,b]=sample(x,y);
+  const lum=.3*r+.59*g+.11*b;
+  const d=Math.hypot((x-170)/178,(y-228)/290);
+  let al=Math.min(1,Math.max(0,(1.05-d)/.3));          // soft edge, no frame
+  if(b>r*1.15) al*=.12;                                  // let the backdrop fall into black
+  al*=w;
+  if(al<.03) return;
+  const ang=rnd()*6.283,rad=120+Math.pow(rnd(),.6)*520;
+  data.push(x,y, 170+Math.cos(ang)*rad, 250+Math.sin(ang)*rad*1.15,
+    r,g,b,al*(.72+.28*Math.min(1,lum*1.6)),
+    cell, rnd()*.55+.45*Math.min(1,Math.hypot(x-FACE[0],y-FACE[1])/300), rnd(), n%5+under*.9);
+}
+// cross-fade between coarse and fine letters so no patch edge shows
+const blend=(x,y,f)=>smooth01((Math.hypot((x-f[0])/f[2],(y-f[1])/f[3])-.55)/.65);
+const smooth01=v=>{v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)};
+const C=1.5;
+for(let y=0,row=0;y<H;y+=C,row++)for(let x=0,n=row*2;x<W;x+=C,n++){
+  add(x,y,C,n,Math.min(...FINE.map(f=>blend(x,y,f))));
+  // the same soft second layer everywhere, so every area is equally bright
+  add(x+C/2,y+C/2,C,n+2,1,1);
+}
+FINE.forEach(f=>{const [cx,cy,rx,ry,c]=f;
+  for(let y=cy-ry*1.2,row=0;y<=cy+ry*1.2;y+=c,row++)for(let x=cx-rx*1.2,n=row*2;x<=cx+rx*1.2;x+=c,n++)
+    add(x,y,c,n,1-blend(x,y,f));
+});
+
+const atlas=document.createElement('canvas');atlas.width=640;atlas.height=128;
+const a=atlas.getContext('2d');a.fillStyle='#fff';a.textAlign='center';a.textBaseline='middle';
+a.font='900 108px Georgia,serif';a.lineWidth=5;a.strokeStyle='#fff';
+[...NAME].forEach((ch,i)=>{a.strokeText(ch,i*128+64,69);a.fillText(ch,i*128+64,69)});
+
+const vs=`#version 300 es
+in vec2 aT,aS;in vec4 aC,aM;
+uniform vec2 uRes,uCam;uniform float uScale,uTime,uForm,uZoom;
+out vec2 vUv;out vec4 vC;
+void main(){
+  vec2 q=vec2(gl_VertexID&1,gl_VertexID>>1);
+  float rn=aM.z;
+  float p=clamp((uForm*1.6-aM.y*.6)/1.,0.,1.);p=p*p*p*(p*(p*6.-15.)+10.);
+  vec2 from=aS+vec2(sin(uTime*.23+rn*40.),cos(uTime*.19+rn*70.))*14.;
+  vec2 dir=aT-from;
+  vec2 pos=mix(from,aT,p)+vec2(-dir.y,dir.x)*sin(p*3.14159)*(rn-.35)*.45;
+  float home=mix(1.75,1.22,uZoom);
+  float size=mix(3.+rn*rn*9.,aM.x*home,p);
+  float ang=(1.-p)*(rn-.5)*9.;
+  vec2 d=(q-.5)*size;d=mat2(cos(ang),sin(ang),-sin(ang),cos(ang))*d;
+  vec2 s=(pos+d-uCam)*uScale;
+  gl_Position=vec4(s.x/uRes.x*2.,-s.y/uRes.y*2.,0,1);
+  vUv=vec2((floor(aM.w)+q.x)/5.,q.y);
+  float early=step(rn,.07)*(.25+.45*abs(sin(uTime*.7+rn*90.)))*smoothstep(0.,2.5,uTime);
+  float under=fract(aM.w)/.9;
+  vec3 col=pow(aC.rgb,vec3(.88))*1.1;
+  vC=vec4(mix(vec3(1.,.86,.68),col,smoothstep(0.,.5,p)),mix(early,aC.a*(1.-under*uZoom*.5),smoothstep(0.,.6,p)));
+}`;
+const fs=`#version 300 es
+precision mediump float;
+uniform sampler2D uA;uniform float uUnder;in vec2 vUv;in vec4 vC;out vec4 o;
+void main(){float g=texture(uA,vUv,-.6).a;float al=g*vC.a;if(al<.01)discard;o=vec4(vC.rgb,al);}`;
+const prog=gl.createProgram();
+for(const [type,src] of [[gl.VERTEX_SHADER,vs],[gl.FRAGMENT_SHADER,fs]]){
+  const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
+  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(s);gl.attachShader(prog,s)}
+gl.linkProgram(prog);gl.useProgram(prog);
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(data),gl.STATIC_DRAW);
+[['aT',2,0],['aS',2,8],['aC',4,16],['aM',4,32]].forEach(([n,len,off])=>{
+  const l=gl.getAttribLocation(prog,n);gl.enableVertexAttribArray(l);
+  gl.vertexAttribPointer(l,len,gl.FLOAT,false,48,off);gl.vertexAttribDivisor(l,1)});
+gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());
+gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,atlas);
+gl.generateMipmap(gl.TEXTURE_2D);
+gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+const U={};['uRes','uCam','uScale','uTime','uForm','uZoom'].forEach(n=>U[n]=gl.getUniformLocation(prog,n));
+
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const clamp=v=>Math.min(1,Math.max(0,v)),smooth=v=>{v=clamp(v);return v*v*v*(v*(v*6-15)+10)};
+let t=+location.hash.slice(1)||0,last=performance.now();
+document.getElementById('again').onclick=()=>{t=0;document.body.className=''};
+function frame(now){
+  t+=Math.min(.25,(now-last)/1000);last=now;
+  const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth*dpr|0,h=innerHeight*dpr|0;
+  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;gl.viewport(0,0,w,h)}
+  // 0-4s drift, 4-12s formation, 12-15s portrait, 15-33s zoom
+  const form=still?1:clamp((t-4)/8),z=still?0:smooth((t-15)/18);
+  const s0=Math.min(w/300,h/500),s1=Math.min(w,h)/20;
+  const sc=s0*Math.pow(s1/s0,z)*(1+.025*smooth((t-10)/5));
+  const k=(1-z)*s0/(s0*Math.pow(s1/s0,z));
+  gl.clearColor(.012,.012,.02,1);gl.clear(gl.COLOR_BUFFER_BIT);
+  gl.uniform2f(U.uRes,w,h);
+  gl.uniform2f(U.uCam,EYE[0]+(170-EYE[0])*k,EYE[1]+(250-EYE[1])*k);
+  gl.uniform1f(U.uScale,sc);gl.uniform1f(U.uTime,t);gl.uniform1f(U.uForm,form);gl.uniform1f(U.uZoom,z);
+  gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,data.length/12);
+  document.body.classList.toggle('end',t>(still?3:37));
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+document.title+='';
+console.log('letters',data.length/12);
+}
+</script>
+</body>
+</html>

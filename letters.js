@@ -1,7 +1,7 @@
 /* Her portrait, born from the letters of her name. Full-bleed, no frame. */
 (function () {
   var still = matchMedia("(prefers-reduced-motion: reduce)").matches, IW = 600, IH = 1040;
-  var OUT = [130,230,185,110,280,50,420,32,540,55,630,140,690,260,725,420,795,560,770,640,725,700,765,790,815,900,822,1000,840,900,840,1456,0,1456,0,880,20,830,110,775,175,700,185,640,135,520,125,380];
+  var OUT = [423,17,589,51,720,172,789,358,794,586,851,729,863,915,794,1001,880,1101,880,1487,-40,1487,-40,1015,34,944,-17,801,40,664,51,429,143,177,274,57];
   var sec = document.createElement("section");
   sec.setAttribute("aria-label", "Her portrait, written in the letters of her name");
   sec.style.cssText = "position:relative;height:100svh;min-height:560px;overflow:hidden;cursor:pointer;background:linear-gradient(#2E2434 0,#120c1a 16%,#0b0712 50%,#120c1a 82%,#2E2434 100%)";
@@ -57,12 +57,12 @@
     if (!t0) t0 = now;
     var t = still ? 20 : (now - t0) / 1000, sh = ease((t - 3.6) / 2.6), i;
     x.clearRect(0, 0, W, H);
-    var fx = OX + IW * S * .45, fy = OY + IH * S * .29;
+    var fx = OX + IW * S * .48, fy = OY + IH * S * .364;
     var halo = x.createRadialGradient(fx, fy, 10, fx, fy, IH * S * .55);
     halo.addColorStop(0, "rgba(232,196,230," + (.34 * sh + .08) + ")"); halo.addColorStop(.5, "rgba(150,110,190,.13)"); halo.addColorStop(1, "rgba(0,0,0,0)");
     x.fillStyle = halo; x.fillRect(0, 0, W, H);
-    var z = 1 + .22 * ease((t - 6) / 9) + .012 * Math.sin(t * .7);
-    x.save(); x.translate(fx, fy); x.scale(z, z); x.translate(-fx, -fy); x.translate(OX, OY); x.scale(S, S);
+    var zk = still ? 0 : ease((t - 6) / 9), z = 1 + 1.5 * zk + .012 * Math.sin(t * .7);
+    x.save(); x.translate((W / 2 - fx) * zk, (H * .44 - fy) * zk); x.translate(fx, fy); x.scale(z, z); x.translate(-fx, -fy); x.translate(OX, OY); x.scale(S, S);
     x.globalAlpha = sh * .96; x.drawImage(photo, 0, 0);
     var sweep = ((t - 4) % 6) / 2.5 * (IW + IH) - 100;
     for (i = 0; i < P.length; i++) {
@@ -109,7 +109,7 @@
       sec.addEventListener("click", function () { t0 = 0; });
       if (window.REMA_GSAP) window.REMA_GSAP.ScrollTrigger.refresh();
     };
-    img.src = "./study/portrait.webp";
+    img.src = "./study/remas-new-portrait.webp";
   }
   new MutationObserver(place).observe(document.body, { childList: true, subtree: true });
   place();

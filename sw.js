@@ -1,5 +1,5 @@
-/* Remas gift site service worker. Version 1125e79734 (changes whenever any file changes). */
-const VER = "1125e79734";
+/* Remas gift site service worker. Version e6e0d61446 (changes whenever any file changes). */
+const VER = "33cf0c68d3";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",
@@ -37,8 +37,8 @@ const PRECACHE = [
  "photos/sunset-sea.webp",
  "photos/watch/watch-1.jpg",
  "photos/watch/watch-2.jpg",
- "study/portrait-640.webp",
- "study/portrait.webp",
+ "study/remas-new-portrait-640.webp",
+ "study/remas-new-portrait.webp",
  "video/finale-bg.jpg",
  "voices/angham.jpg",
  "voices/ramy-sabry.jpg",

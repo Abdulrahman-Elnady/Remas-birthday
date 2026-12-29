@@ -5,7 +5,7 @@ var nowS=function(){return Math.round((Date.now()-T0)/1000)};
 if(/^G-[A-Z0-9]+$/i.test(gid)){window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};window.gtag("js",new Date());window.gtag("config",gid);var sc=document.createElement("script");sc.async=!0;sc.src="https://www.googletagmanager.com/gtag/js?id="+encodeURIComponent(gid);var ap=function(){document.head.appendChild(sc)};window.requestIdleCallback?requestIdleCallback(ap,{timeout:5000}):setTimeout(ap,3000)}else gid="";
 var cut=function(v){return typeof v==="boolean"?String(v):typeof v==="string"?v.replace(/\s+/g," ").trim().slice(0,100):v};
 var send=function(name,params,beacon){try{if(!gid||!window.gtag)return;var p={};for(var k in params||{}){var v=params[k];if(v!==undefined&&v!==null&&v!==""&&v===v)p[k]=cut(v)}p.t_since_open=nowS();if(beacon)p.transport_type="beacon";window.gtag("event",name,p)}catch(e){}};
-window.remaTrack=function(name,params){send(name,params);try{if(ep&&name==="wish_sent"){fetch(ep,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:"Rema's wish: "+((params&&params.wish_text)||""),keepalive:!0}).catch(function(){})}}catch(e){}};
+window.remaTrack=function(name,params){send(name,params);try{if(name==="wish_sent"&&window.remaNotify){window.remaNotify("Her wish: "+((params&&params.wish_text)||""))}}catch(e){}};
 if(!gid&&!ep)return;
 /* --- visit and device info --- */
 var vis=0;try{vis=(parseInt(localStorage.getItem("rema-visits"),10)||0)+1;localStorage.setItem("rema-visits",String(vis))}catch(e){}

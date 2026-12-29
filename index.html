@@ -42,33 +42,7 @@
     <script defer src="./journey112.js"></script>
     <script type="module" crossorigin src="./assets/index-letters.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-facet111.css">
-    <script>
-      /* Visit ping: sends a private push notification (ntfy.sh) when the site is opened.
-         Use ?from=rema on her link. ?from=me or localhost is ignored. */
-      (function () {
-        try {
-          var TOPIC = "rema-gift-f67ea7d9ea";
-          var h = location.hostname;
-          if (h === "localhost" || h === "127.0.0.1" || h === "") return;
-          var q = new URLSearchParams(location.search);
-          var who = (q.get("from") || "unknown").replace(/[^\w\- ]/g, "").slice(0, 24) || "unknown";
-          if (who.toLowerCase() === "me") return;
-          if (sessionStorage.getItem("pinged")) return;
-          sessionStorage.setItem("pinged", "1");
-          var returning = false;
-          try { returning = !!localStorage.getItem("seen"); localStorage.setItem("seen", "1"); } catch (e) {}
-          var ua = navigator.userAgent;
-          var device = /iPhone/.test(ua) ? "iPhone" : /iPad/.test(ua) ? "iPad" : /Android/.test(ua) ? "Android" : /Mac/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : "Other";
-          var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
-          fetch("https://ntfy.sh/" + TOPIC + "?title=" + encodeURIComponent("Site opened by " + who) + "&tags=" + (returning ? "repeat" : "gift"), {
-            method: "POST",
-            keepalive: true,
-            mode: "no-cors",
-            body: (returning ? "Opened again" : "First open") + " | " + device + " | " + (tz || "tz ?") + " | " + new Date().toLocaleString("en-GB")
-          }).catch(function () {});
-        } catch (e) {}
-      })();
-    </script>
+    <script defer src="./notify.js"></script>
     <script>
       /* Offline + faster repeat opens. Registers after load; never reloads the page. */
       if ("serviceWorker" in navigator && location.protocol === "https:") {

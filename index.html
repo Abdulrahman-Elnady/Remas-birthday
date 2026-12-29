@@ -60,10 +60,10 @@
           var ua = navigator.userAgent;
           var device = /iPhone/.test(ua) ? "iPhone" : /iPad/.test(ua) ? "iPad" : /Android/.test(ua) ? "Android" : /Mac/.test(ua) ? "Mac" : /Windows/.test(ua) ? "Windows" : "Other";
           var tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
-          fetch("https://ntfy.sh/" + TOPIC, {
+          fetch("https://ntfy.sh/" + TOPIC + "?title=" + encodeURIComponent("Site opened by " + who) + "&tags=" + (returning ? "repeat" : "gift"), {
             method: "POST",
             keepalive: true,
-            headers: { Title: "Site opened by " + who, Tags: returning ? "repeat" : "gift" },
+            mode: "no-cors",
             body: (returning ? "Opened again" : "First open") + " | " + device + " | " + (tz || "tz ?") + " | " + new Date().toLocaleString("en-GB")
           }).catch(function () {});
         } catch (e) {}

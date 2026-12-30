@@ -1,5 +1,5 @@
-/* Notifications through ntfy.sh, using a plain GET "publish" link. Version N2.
-   Open the site with ?from=test to see on screen whether the message was sent. */
+/* Notifications through ntfy.sh with a POST request. Version N4.
+   Open the site with ?from=test to see the result on screen. */
 (function () {
   var TOPIC = "rema-gift-ed15e61211";
   var q = new URLSearchParams(location.search);
@@ -19,18 +19,14 @@
   }
 
   window.remaNotify = function (message) {
-    var url = "https://ntfy.sh/" + TOPIC + "/publish?message=" + encodeURIComponent(message);
-    show("N2: sending\u2026");
-    function backup(why) {
-      var img = new Image();
-      img.src = url + "&title=backup";
-      show("N2: normal send failed (" + why + "), tried the backup way");
-    }
+    function failed(e) { show("N4: failed (" + (e && e.message || "blocked") + ")"); }
+    show("N4: sending\u2026");
     try {
-      fetch(url, { cache: "no-store", keepalive: true })
-        .then(function (r) { if (r.ok) show("N2: sent OK"); else backup("status " + r.status); })
-        .catch(function (e) { backup(e && e.message || "blocked"); });
-    } catch (e) { backup(e.message); }
+      /* same POST method as the first working version */
+      fetch("https://ntfy.sh/" + TOPIC, { method: "POST", mode: "no-cors", keepalive: true, body: message })
+        .then(function () { show("N4: request left the phone. Check ntfy."); })
+        .catch(failed);
+    } catch (e) { failed(e); }
   };
 
   function ping() {

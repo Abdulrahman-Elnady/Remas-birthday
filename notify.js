@@ -1,7 +1,7 @@
 /* Notifications through ntfy.sh, using a plain GET "publish" link. Version N2.
    Open the site with ?from=test to see on screen whether the message was sent. */
 (function () {
-  var TOPIC = "rema-gift-f67ea7d9ea";
+  var TOPIC = "rema-gift-ed15e61211";
   var q = new URLSearchParams(location.search);
   var who = (q.get("from") || "unknown").replace(/[^\w\- ]/g, "").slice(0, 24) || "unknown";
   var test = /^test/i.test(who);

@@ -1,7 +1,6 @@
-/* Notifications through ntfy.sh, using a plain GET "publish" link. Version N2.
+/* Notifications go through your own relay (WISH_ENDPOINT in config.js), which publishes to ntfy. Version N3.
    Open the site with ?from=test to see on screen whether the message was sent. */
 (function () {
-  var TOPIC = "rema-gift-f67ea7d9ea";
   var q = new URLSearchParams(location.search);
   var who = (q.get("from") || "unknown").replace(/[^\w\- ]/g, "").slice(0, 24) || "unknown";
   var test = /^test/i.test(who);
@@ -19,18 +18,15 @@
   }
 
   window.remaNotify = function (message) {
-    var url = "https://ntfy.sh/" + TOPIC + "/publish?message=" + encodeURIComponent(message);
-    show("N2: sending\u2026");
-    function backup(why) {
-      var img = new Image();
-      img.src = url + "&title=backup";
-      show("N2: normal send failed (" + why + "), tried the backup way");
-    }
+    var relay = ((window.REMA_CONFIG || {}).WISH_ENDPOINT || "").trim();
+    if (!relay) { show("N3: no relay address in config.js"); return; }
+    show("N3: sending\u2026");
     try {
-      fetch(url, { cache: "no-store", keepalive: true })
-        .then(function (r) { if (r.ok) show("N2: sent OK"); else backup("status " + r.status); })
-        .catch(function (e) { backup(e && e.message || "blocked"); });
-    } catch (e) { backup(e.message); }
+      /* a plain string body keeps this a simple request (no preflight) */
+      fetch(relay, { method: "POST", body: message, cache: "no-store", keepalive: true })
+        .then(function (r) { show(r.ok ? "N3: sent OK" : "N3: failed, status " + r.status); })
+        .catch(function (e) { show("N3: failed (" + (e && e.message || "blocked") + ")"); });
+    } catch (e) { show("N3: failed (" + e.message + ")"); }
   };
 
   function ping() {

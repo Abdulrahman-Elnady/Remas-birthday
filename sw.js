@@ -1,5 +1,5 @@
-/* Remas gift site service worker. Version e6e0d61446 (changes whenever any file changes). */
-const VER = "d09d474739";
+/* Remas gift site service worker. Version f939e98add (changes whenever any file changes). */
+const VER = "f939e98add";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",
@@ -135,6 +135,8 @@ self.addEventListener("fetch", (e) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   if (req.mode === "navigate") { e.respondWith(page(e).catch(() => caches.match(INDEX))); return; }
+  /* settings and notifications: always take the newest copy, cache only as offline backup */
+  if (/\/(config|notify)\.js$/.test(url.pathname)) { e.respondWith(fetch(req, { cache: "no-cache" }).catch(() => caches.match(req))); return; }
   if (isMedia(url)) { e.respondWith(media(e, url).catch(() => fetch(req))); return; }
   e.respondWith(asset(e).catch(() => fetch(req)));
 });

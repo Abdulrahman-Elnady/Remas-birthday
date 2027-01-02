@@ -1,5 +1,5 @@
-/* Remas gift site service worker. Version 11752b46a6 (changes whenever any file changes). */
-const VER = "11752b46a6";
+/* Remas gift site service worker. Version e1a66e940c (changes whenever any file changes). */
+const VER = "e1a66e940c";
 const CORE = "rema-core-" + VER, MEDIA = "rema-media-" + VER;
 const PRECACHE = [
  "./",
@@ -10,7 +10,6 @@ const PRECACHE = [
  "sky-data.js",
  "sky86.js",
  "journey112.js",
- "bridge.js",
  "letters.js",
  "letter-portrait.html",
  "study/remas-letters.jpg",
@@ -114,11 +113,12 @@ async function media(e, url) {
 
 async function page(e) {
   const c = await caches.open(CORE);
-  const net = fetch(e.request).then((r) => { if (r && r.ok) c.put(INDEX, r.clone()); return r; });
+  /* newest page first, so an upload shows on the next open; the saved copy covers offline or a very slow network */
+  const net = fetch(e.request, { cache: "no-cache" }).then((r) => { if (r && r.ok) c.put(INDEX, r.clone()); return r; });
   const cached = await c.match(INDEX);
-  /* open at once from cache when there is one; refresh it in the background */
-  if (cached) { e.waitUntil(net.catch(() => {})); return cached; }
-  return net;
+  if (!cached) return net;
+  e.waitUntil(net.catch(() => {}));
+  return Promise.race([net.then((r) => (r.ok ? r : cached)).catch(() => cached), new Promise((res) => setTimeout(() => res(cached), 4000))]);
 }
 
 async function asset(e) {
@@ -137,7 +137,7 @@ self.addEventListener("fetch", (e) => {
   if (url.origin !== self.location.origin) return;
   if (req.mode === "navigate") { e.respondWith(page(e).catch(() => caches.match(INDEX))); return; }
   /* settings and notifications: always take the newest copy, cache only as offline backup */
-  if (/\/(config|notify)\.js$/.test(url.pathname)) { e.respondWith(fetch(req, { cache: "no-cache" }).catch(() => caches.match(req))); return; }
+  if (/\/(config|notify|letters)\.js$/.test(url.pathname)) { e.respondWith(fetch(req, { cache: "no-cache" }).catch(() => caches.match(req))); return; }
   if (isMedia(url)) { e.respondWith(media(e, url).catch(() => fetch(req))); return; }
   e.respondWith(asset(e).catch(() => fetch(req)));
 });

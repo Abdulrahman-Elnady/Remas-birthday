@@ -117,8 +117,8 @@ const U={};['uRes','uCam','uScale','uTime','uForm','uZoom'].forEach(n=>U[n]=gl.g
 
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const clamp=v=>Math.min(1,Math.max(0,v)),smooth=v=>{v=clamp(v);return v*v*v*(v*(v*6-15)+10)};
-let t=+location.hash.slice(1)||0,last=performance.now();
-document.getElementById('again').onclick=()=>{t=0;document.body.className=''};
+let t=+location.hash.slice(1)||1,last=performance.now();
+document.getElementById('again').onclick=()=>{t=1;document.body.className=''};
 function frame(now){
   t+=Math.min(.25,(now-last)/1000);last=now;
   const dpr=Math.min(devicePixelRatio||1,2),w=innerWidth*dpr|0,h=innerHeight*dpr|0;

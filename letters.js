@@ -2,7 +2,7 @@
 (function () {
   var sec = document.createElement("section");
   sec.setAttribute("aria-label", "Her portrait, written in the letters of her name");
-  sec.style.cssText = "position:relative;height:100svh;min-height:560px;overflow:hidden;cursor:pointer;background:linear-gradient(#030305,#030305 12%,#030305 88%,#2E2434)";
+  sec.style.cssText = "position:relative;height:100svh;min-height:560px;overflow:hidden;cursor:pointer;background:linear-gradient(#2E2434,#030305 12%,#030305 88%,#2E2434)";
   var frame = null, html = null, placed = false;
   function load() {
     return html || (html = fetch("./letter-portrait.html").then(function (r) {
@@ -24,14 +24,16 @@
   function place() {
     var slot = document.getElementById("letters-slot");
     if (!slot) return;
-    if (sec.parentNode !== slot) { if (window.REMA_BRIDGE) slot.appendChild(window.REMA_BRIDGE); slot.appendChild(sec); }
+    if (sec.parentNode !== slot) slot.appendChild(sec);
     if (placed) return;
     placed = true;
     new IntersectionObserver(function (es) {
       var r = es[es.length - 1].intersectionRatio;
-      if (r >= .4 && !frame) play();
+      if (r >= .08 && !frame) play();
       else if (r === 0) stop();
-    }, { threshold: [0, .4] }).observe(sec);
+    }, { threshold: [0, .08] }).observe(sec);
+    load().catch(function () {});   /* fetch the scene and photo early, so nothing waits when she arrives */
+    new Image().src = "./study/remas-letters.jpg";
     sec.addEventListener("click", play);
     if (window.REMA_GSAP) window.REMA_GSAP.ScrollTrigger.refresh();
   }
